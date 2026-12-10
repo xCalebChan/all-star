@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101b2d">
+  <meta name="description" content="A daily, explainable NBA All-Star ladder built from current-season player stats.">
+  <title>All-Star Ladder</title><link rel="preconnect" href="https://cdn.nba.com"><link rel="stylesheet" href="styles.css">
+</head>
+<body><div class="page-shell">
+  <header class="topbar"><a class="brand" href="#top"><span class="brand-mark">✦</span><span>COURTSIDE<span class="brand-light"> / ALL-STAR LADDER</span></span></a><span class="season-pill"><span class="live-dot"></span> <span id="season-label">SEASON</span></span></header>
+  <main id="top">
+    <section class="hero"><div class="hero-copy"><div class="eyebrow"><span></span> THE RACE, UPDATED DAILY</div><h1>Who’s earning<br>their <em>spot?</em></h1><p>A living picture of the All-Star race. Every case, every number, in one place.</p><div class="hero-meta"><span class="refresh-icon">↻</span><span id="updated">Waiting for the first stats refresh</span></div></div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="ball"><span class="ball-line v"></span><span class="ball-line h"></span><span class="ball-line d1"></span><span class="ball-line d2"></span></div><div class="art-label"><b>THE</b><b>RACE</b><span>ALL-STAR WATCH</span></div></div>
+    </section>
+    <section class="metrics" aria-label="Ladder summary"><div class="metric"><span class="metric-label">PLAYERS TRACKED</span><strong id="player-count">—</strong><span class="metric-note">with regular-season minutes</span></div><div class="metric"><span class="metric-label">TOP OF THE LADDER</span><strong id="leader-name">Loading</strong><span class="metric-note" id="leader-note">Season leader right now</span></div><div class="metric"><span class="metric-label">MODEL</span><strong class="model-type">Impact index</strong><span class="metric-note">stats · efficiency · wins · availability</span></div></section>
+    <section class="ladder-section"><div class="section-heading"><div><div class="eyebrow dark-eyebrow">THE DAILY BOARD</div><h2>The ladder<span class="heading-star">✦</span></h2></div><span id="game-note" class="game-note">NBA stats feed</span></div>
+      <div class="toolbar"><div class="tabs" role="group" aria-label="Conference filter"><button class="tab active" data-conference="All">All players</button><button class="tab" data-conference="East">East</button><button class="tab" data-conference="West">West</button></div><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Find a player or team" autocomplete="off"></label></div>
+      <div class="board-labels"><span>RANK / PLAYER</span><span>THE CASE</span><span>SEASON LINE</span><span>INDEX</span></div><div id="player-list" class="player-list"><div class="empty-state"><span class="loader"></span><p>Connecting to the season stats…</p></div></div>
+    </section>
+    <section class="method-card"><div class="method-icon">✳</div><div><div class="eyebrow dark-eyebrow">HOW TO READ THE BOARD</div><h3>A strong case has more than one number.</h3><p id="model-note">The index compares players across scoring, playmaking, rebounding, defense, shooting, team success and availability. The case tags show where each player stands out. This is a stats-based ladder, not an official ballot.</p><div class="fine-print" id="vote-note">Official fan vote totals are not part of this data feed.</div></div></section>
+  </main><footer><span>COURTSIDE <span class="brand-light">/ ALL-STAR LADDER</span></span><span>Independent fan project · Data from NBA Stats</span></footer>
+</div><script src="app.js"></script></body></html>

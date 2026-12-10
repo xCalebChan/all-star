@@ -1,88 +1,48 @@
-NBA All-Star Predictor
-A Machine Learning pipeline that uses historical performance data, voting trends, and social media footprints to predict NBA All-Star selections. Unlike simple stat-trackers, this project uses Z-Scores to compare players across different eras and Random Forest classifiers to model the complex relationship between Fan, Media, and Player voting blocks.
+# Courtside · All-Star Ladder
 
-Key Features
-Era-Adjusted Analysis: Uses Z-Scores (Standard Deviations from the mean) to fairly compare stats from the "Dead Ball" era (early 2000s) with today's high-scoring explosions.
+A current-season, explainable NBA All-Star ladder built on the original project. The previous scripts and documentation remain in [`legacy/`](legacy/).
 
-Explainable AI: The model outputs a Probability Score (0-100%) and generates plain-English "Key Factors" (e.g., "Elite Scoring, High Popularity" vs. "Role Player Stats") so you know why a player is selected.
+## What it does
 
-Visual Analytics: Automatically generates folder-organized graphs for every season, showing Feature Importance, Box Plots of All-Star thresholds, and "Social vs. Vote" scatter plots.
+- Pulls regular-season player stats from the NBA Stats API for **2026–27**.
+- At **3:00 AM America/Toronto**, checks whether games finished the previous local day. It refreshes the snapshot only when at least one game is final.
+- Publishes player headshots, rank, scoring and playmaking stats, rebounds, steals, blocks, shooting, team record, ladder index, strengths and statistical watch-outs to the responsive website.
+- Uses an explainable within-season impact index. It is a ranking aid, not an official selection or a probability of receiving votes.
+- Does not invent fan-vote totals. Official vote results are shown only if a future source is wired in.
 
-```text
-📂 Project Root
-├── data/
-│   ├── pre_allstar_stats_2023-24.csv    # Historical Performance Data
-│   ├── nba_all_star_votes_2024.csv      # Historical Voting Labels (Ground Truth)
-│   ├── nba_social.csv                   # Social Media Snapshot (Followers/Country)
-│   └── ...
-├── graphs/                              # Generated Visualizations
-│   ├── 2024/                            # Year-specific analysis
-│   └── ...
-├── model.py                             # Main Training & Prediction Logic
-├── graphs.py                            # Graph Generation Script
-├── requirements.txt                     # Python Dependencies
-└── README.md                            # Project Documentation
+The existing repository did not include its historical CSV training files. The live site therefore runs a transparent season-relative index, rather than pretending the old supervised model was trained on data that is absent. The archived predictor scripts are available for future historical-model work.
+
+## First refresh
+
+The workflow supports a manual kickoff. In GitHub, open **Actions → Refresh All-Star ladder → Run workflow**. A manual run fetches stats even if the previous day had no games. Scheduled runs start publishing after the first game day.
+
+The NBA Stats API can occasionally throttle requests. A failed refresh leaves the last successful snapshot in place.
+
+## Website
+
+The site is a static app in `site/` and reads `site/data/ladder.json`. The included `vercel.json` publishes that folder at the domain root. Import this repository into Vercel with the repository root as the project root; no build command is needed. Vercel can then deploy on each push, including the daily ladder snapshot commits.
+
+GitHub Pages is also supported: set **Settings → Pages → Build and deployment → Source → GitHub Actions**, then run **Actions → Publish ladder website** once. Each successful scheduled data update triggers a fresh Pages deployment too.
+
+For local preview, serve the repository root so the relative JSON endpoint resolves:
+
+```bash
+python -m http.server 8000
 ```
 
-Installation & Usage
-1. Prerequisites
-Ensure you have Python installed along with the required libraries:
+Then open `http://localhost:8000/site/`.
 
-Bash
+## Local data refresh
 
-pip install pandas numpy scikit-learn matplotlib seaborn
+Python 3.10 or newer is required.
 
-2. Generating Predictions
-To train the model on all historical data and predict the current season's All-Stars:
+```bash
+pip install -r requirements.txt
+python -m allstar.refresh --force
+```
 
-Bash
+The season can be changed with `NBA_SEASON`, for example `NBA_SEASON=2027-28`.
 
-python model.py
-Input: Reads all pre_allstar_stats_*.csv files in the data/ folder.
+## Schedule details
 
-Output: Generates nba_all_star_predictions_2025.csv sorted by probability.
-
-3. Visualizing the Data
-To generate year-by-year analysis graphs:
-
-Bash
-
-python graphs.py
-Output: Creates feature importance charts and "Social vs. Votes" scatter plots in the graphs/ directory.
-
-📊 Methodology
-1. Data Cleaning
-Name Normalization: Robust string matching handles inconsistencies like "Luka Dončić" vs. "Luka Doncic" or "J.J. Redick" vs. "JJ Redick" to seamlessly merge Stats, Votes, and Social data.
-
-2. Feature Engineering
-We rely on Z-Scores rather than raw stats.
-
-Why? 25 PPG in 2004 was a league-leading number. In 2025, 25 PPG is common.
-
-A Z-Score of +2.0 in Points means "Top 5% of Scorers" regardless of the year, allowing the model to train on 20 years of history without bias.
-
-3. The Model
-Algorithm: Random Forest Classifier (Balanced Class Weights).
-
-Inputs: Z_PTS, Z_AST, Z_REB, Z_W_PCT (Winning %)
-
-Logic: The model learns the "All-Star Threshold" for each stat and how much Winning and Popularity compensate for lower stats (and vice versa).
-
-Future Roadmap & Potential Additions
-1. Social Impact Analysis
-The "Viral Multiplier": Quantify exactly how much 1 Million Instagram followers is worth in terms of "Points Per Game." (e.g., Does having 10M followers offset scoring 5 fewer PPG?)
-
-Market Size Bias: Integrate "Market Size" (New York vs. Oklahoma City) to see how playing in a media hub affects the "Media Vote" (25% weight).
-
-2. "The Snub Detector" (Historical Validation) 
-Time Machine Mode: Run the model on controversial past seasons (e.g., 2011, 2015) to see if the AI agrees with the historic "Snubs."
-
-Reserve vs. Starter Logic: Build two separate pipelines—one for Starters (heavily weighted by Fans) and one for Reserves (heavily weighted by Coaches/Winning/Efficiency) to improve accuracy for the bottom of the roster.
-
-3. Advanced Metrics Integration 
-Defensive Impact: Currently, defense is hard to capture with box-score stats (STL, BLK). Integrating advanced stats like Defensive Rating or D-LEBRON could help predict the "Rudy Gobert" type All-Stars who make it on defense alone.
-
-Availability Filter: Add logic to automatically flag players with low GP (Games Played) who might technically qualify statistically but are ineligible due to the NBA's 65-game rule.
-
-4. Live Data Scraping 🌐
-Build a scraper (using BeautifulSoup or nba_api) to pull live stats from Basketball-Reference daily, allowing for real-time "All-Star Probability" tracking throughout the season.
+GitHub Actions schedules use UTC. The workflow runs at both 07:00 and 08:00 UTC so one run aligns with 3 AM Toronto time through daylight-saving changes; a timezone check skips the other run. GitHub may delay scheduled runs during busy periods. The scheduler requires Actions to be enabled and the workflow on the default branch.

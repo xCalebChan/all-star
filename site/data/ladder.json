@@ -1,0 +1,10 @@
+{
+  "season": "2026-27",
+  "updatedAt": null,
+  "updatedLabel": "Waiting for the first stats refresh",
+  "gamesOnRefreshDay": 0,
+  "model": "Season-relative impact index",
+  "modelNote": "An explainable score combining scoring, playmaking, rebounding, defense, shooting, team success and availability. It is a ranking aid, not an official selection or voting probability.",
+  "voteData": "Official fan vote totals are not published in the daily NBA player-stats feed.",
+  "players": []
+}
