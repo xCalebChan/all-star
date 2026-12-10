@@ -1,17 +1,18 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-09T20:54:17.973154-05:00",
-  "updatedLabel": "Dec 9, 2026 \u00b7 08:54 PM ET",
+  "updatedAt": "2026-12-09T21:26:40.478987-05:00",
+  "updatedLabel": "Dec 9, 2026 \u00b7 09:26 PM ET",
   "gamesOnRefreshDay": 2,
   "model": "Season-relative impact index",
   "dataSource": "ESPN NBA player statistics",
   "modelNote": "An explainable score combining scoring, playmaking, rebounding, defense, shooting, team success and availability. It is a ranking aid, not an official selection or voting probability.",
-  "voteData": "Official fan vote totals are not published in the daily NBA player-stats feed.",
+  "voteData": "Starter watch is stat-led. The latest published NBA formula weights fans 50%, current players 25% and media 25%; official vote totals are not included in this stats feed.",
   "players": [
     {
       "id": 3945274,
       "name": "Luka Doncic",
       "team": "LAL",
+      "conference": "West",
       "gp": 21,
       "min": 36.5,
       "pts": 35.9,
@@ -36,12 +37,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 1
+      "rank": 1,
+      "conferenceRank": 1
     },
     {
       "id": 5104157,
       "name": "Victor Wembanyama",
       "team": "SA",
+      "conference": "West",
       "gp": 23,
       "min": 31.3,
       "pts": 31.6,
@@ -66,12 +69,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 2
+      "rank": 2,
+      "conferenceRank": 2
     },
     {
       "id": 3112335,
       "name": "Nikola Jokic",
       "team": "DEN",
+      "conference": "West",
       "gp": 21,
       "min": 36.9,
       "pts": 24.3,
@@ -95,12 +100,14 @@
         "steals"
       ],
       "watch": [],
-      "rank": 3
+      "rank": 3,
+      "conferenceRank": 3
     },
     {
       "id": 3032977,
       "name": "Giannis Antetokounmpo",
       "team": "MIA",
+      "conference": "East",
       "gp": 20,
       "min": 32.4,
       "pts": 28.4,
@@ -127,12 +134,14 @@
       "watch": [
         "free-throw shooting"
       ],
-      "rank": 4
+      "rank": 4,
+      "conferenceRank": 1
     },
     {
       "id": 4871144,
       "name": "Alperen Sengun",
       "team": "HOU",
+      "conference": "West",
       "gp": 21,
       "min": 33.4,
       "pts": 22.7,
@@ -157,12 +166,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 5
+      "rank": 5,
+      "conferenceRank": 4
     },
     {
       "id": 5041939,
       "name": "Cooper Flagg",
       "team": "DAL",
+      "conference": "West",
       "gp": 21,
       "min": 34.3,
       "pts": 25.2,
@@ -186,12 +197,14 @@
         "rim protection"
       ],
       "watch": [],
-      "rank": 6
+      "rank": 6,
+      "conferenceRank": 5
     },
     {
       "id": 4065648,
       "name": "Jayson Tatum",
       "team": "BOS",
+      "conference": "East",
       "gp": 22,
       "min": 34.8,
       "pts": 26.3,
@@ -216,12 +229,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 7
+      "rank": 7,
+      "conferenceRank": 2
     },
     {
       "id": 4566434,
       "name": "Franz Wagner",
       "team": "ORL",
+      "conference": "East",
       "gp": 21,
       "min": 36.3,
       "pts": 25.2,
@@ -245,12 +260,14 @@
         "steals"
       ],
       "watch": [],
-      "rank": 8
+      "rank": 8,
+      "conferenceRank": 3
     },
     {
       "id": 4278073,
       "name": "Shai Gilgeous-Alexander",
       "team": "OKC",
+      "conference": "West",
       "gp": 22,
       "min": 34.3,
       "pts": 31.6,
@@ -273,12 +290,14 @@
         "rim protection"
       ],
       "watch": [],
-      "rank": 9
+      "rank": 9,
+      "conferenceRank": 6
     },
     {
       "id": 3136195,
       "name": "Karl-Anthony Towns",
       "team": "NY",
+      "conference": "East",
       "gp": 21,
       "min": 32.7,
       "pts": 21.4,
@@ -302,12 +321,14 @@
         "playmaking"
       ],
       "watch": [],
-      "rank": 10
+      "rank": 10,
+      "conferenceRank": 4
     },
     {
       "id": 4433134,
       "name": "Scottie Barnes",
       "team": "TOR",
+      "conference": "East",
       "gp": 16,
       "min": 35.2,
       "pts": 29.1,
@@ -331,12 +352,14 @@
         "playmaking"
       ],
       "watch": [],
-      "rank": 11
+      "rank": 11,
+      "conferenceRank": 5
     },
     {
       "id": 4683021,
       "name": "Deni Avdija",
       "team": "POR",
+      "conference": "West",
       "gp": 21,
       "min": 32.5,
       "pts": 23.9,
@@ -361,12 +384,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 12
+      "rank": 12,
+      "conferenceRank": 7
     },
     {
       "id": 4432166,
       "name": "Cade Cunningham",
       "team": "DET",
+      "conference": "East",
       "gp": 15,
       "min": 34.8,
       "pts": 24.2,
@@ -391,12 +416,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 13
+      "rank": 13,
+      "conferenceRank": 6
     },
     {
       "id": 3936299,
       "name": "Jamal Murray",
       "team": "DEN",
+      "conference": "West",
       "gp": 20,
       "min": 36.4,
       "pts": 26.1,
@@ -420,12 +447,14 @@
         "free-throw shooting"
       ],
       "watch": [],
-      "rank": 14
+      "rank": 14,
+      "conferenceRank": 8
     },
     {
       "id": 6583,
       "name": "Anthony Davis",
       "team": "WSH",
+      "conference": "East",
       "gp": 20,
       "min": 34.6,
       "pts": 25.6,
@@ -449,12 +478,14 @@
         "shooting efficiency"
       ],
       "watch": [],
-      "rank": 15
+      "rank": 15,
+      "conferenceRank": 7
     },
     {
       "id": 4431678,
       "name": "Tyrese Maxey",
       "team": "PHI",
+      "conference": "East",
       "gp": 23,
       "min": 35.4,
       "pts": 24.7,
@@ -479,12 +510,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 16
+      "rank": 16,
+      "conferenceRank": 8
     },
     {
       "id": 4701230,
       "name": "Jalen Johnson",
       "team": "ATL",
+      "conference": "East",
       "gp": 20,
       "min": 34.2,
       "pts": 20.5,
@@ -508,12 +541,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 17
+      "rank": 17,
+      "conferenceRank": 9
     },
     {
       "id": 3908809,
       "name": "Donovan Mitchell",
       "team": "CLE",
+      "conference": "East",
       "gp": 22,
       "min": 33.9,
       "pts": 25.3,
@@ -536,12 +571,14 @@
         "playmaking"
       ],
       "watch": [],
-      "rank": 18
+      "rank": 18,
+      "conferenceRank": 10
     },
     {
       "id": 1966,
       "name": "LeBron James",
       "team": "PHI",
+      "conference": "East",
       "gp": 18,
       "min": 32.8,
       "pts": 18.1,
@@ -566,12 +603,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 19
+      "rank": 19,
+      "conferenceRank": 11
     },
     {
       "id": 4433136,
       "name": "Walker Kessler",
       "team": "LAL",
+      "conference": "West",
       "gp": 22,
       "min": 31.6,
       "pts": 13.0,
@@ -598,12 +637,14 @@
       "watch": [
         "free-throw shooting"
       ],
-      "rank": 20
+      "rank": 20,
+      "conferenceRank": 9
     },
     {
       "id": 4066261,
       "name": "Bam Adebayo",
       "team": "MIA",
+      "conference": "East",
       "gp": 22,
       "min": 33.5,
       "pts": 19.0,
@@ -628,12 +669,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 21
+      "rank": 21,
+      "conferenceRank": 12
     },
     {
       "id": 4845367,
       "name": "Stephon Castle",
       "team": "SA",
+      "conference": "West",
       "gp": 24,
       "min": 31.0,
       "pts": 17.6,
@@ -657,12 +700,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 22
+      "rank": 22,
+      "conferenceRank": 10
     },
     {
       "id": 4278053,
       "name": "Davion Mitchell",
       "team": "MIA",
+      "conference": "East",
       "gp": 22,
       "min": 35.8,
       "pts": 16.4,
@@ -687,12 +732,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 23
+      "rank": 23,
+      "conferenceRank": 13
     },
     {
       "id": 3934672,
       "name": "Jalen Brunson",
       "team": "NY",
+      "conference": "East",
       "gp": 23,
       "min": 34.9,
       "pts": 25.8,
@@ -714,12 +761,14 @@
         "playmaking"
       ],
       "watch": [],
-      "rank": 24
+      "rank": 24,
+      "conferenceRank": 14
     },
     {
       "id": 4431671,
       "name": "Jaden McDaniels",
       "team": "MIN",
+      "conference": "West",
       "gp": 23,
       "min": 33.6,
       "pts": 17.9,
@@ -744,12 +793,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 25
+      "rank": 25,
+      "conferenceRank": 11
     },
     {
       "id": 4395628,
       "name": "Zion Williamson",
       "team": "NO",
+      "conference": "West",
       "gp": 21,
       "min": 33.0,
       "pts": 22.8,
@@ -775,12 +826,14 @@
       "watch": [
         "team success"
       ],
-      "rank": 26
+      "rank": 26,
+      "conferenceRank": 12
     },
     {
       "id": 3202,
       "name": "Kevin Durant",
       "team": "HOU",
+      "conference": "West",
       "gp": 23,
       "min": 33.1,
       "pts": 20.8,
@@ -805,12 +858,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 27
+      "rank": 27,
+      "conferenceRank": 13
     },
     {
       "id": 3059318,
       "name": "Joel Embiid",
       "team": "PHI",
+      "conference": "East",
       "gp": 17,
       "min": 32.2,
       "pts": 19.9,
@@ -838,12 +893,14 @@
         "three-point shooting",
         "shooting efficiency"
       ],
-      "rank": 28
+      "rank": 28,
+      "conferenceRank": 15
     },
     {
       "id": 3136193,
       "name": "Devin Booker",
       "team": "PHX",
+      "conference": "West",
       "gp": 22,
       "min": 34.9,
       "pts": 24.8,
@@ -866,12 +923,14 @@
         "free-throw shooting"
       ],
       "watch": [],
-      "rank": 29
+      "rank": 29,
+      "conferenceRank": 14
     },
     {
       "id": 4066457,
       "name": "Austin Reaves",
       "team": "LAL",
+      "conference": "West",
       "gp": 17,
       "min": 36.1,
       "pts": 23.9,
@@ -896,12 +955,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 30
+      "rank": 30,
+      "conferenceRank": 15
     },
     {
       "id": 4684740,
       "name": "Amen Thompson",
       "team": "HOU",
+      "conference": "West",
       "gp": 22,
       "min": 32.8,
       "pts": 16.7,
@@ -926,12 +987,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 31
+      "rank": 31,
+      "conferenceRank": 16
     },
     {
       "id": 5142620,
       "name": "Darius Acuff Jr.",
       "team": "SAC",
+      "conference": "West",
       "gp": 22,
       "min": 36.7,
       "pts": 24.9,
@@ -955,12 +1018,14 @@
       "watch": [
         "team success"
       ],
-      "rank": 32
+      "rank": 32,
+      "conferenceRank": 17
     },
     {
       "id": 4397002,
       "name": "Ayo Dosunmu",
       "team": "MIN",
+      "conference": "West",
       "gp": 24,
       "min": 32.4,
       "pts": 17.9,
@@ -985,12 +1050,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 33
+      "rank": 33,
+      "conferenceRank": 18
     },
     {
       "id": 4277905,
       "name": "Trae Young",
       "team": "WSH",
+      "conference": "East",
       "gp": 23,
       "min": 34.2,
       "pts": 17.2,
@@ -1016,12 +1083,14 @@
         "shooting efficiency",
         "rim protection"
       ],
-      "rank": 34
+      "rank": 34,
+      "conferenceRank": 16
     },
     {
       "id": 3155942,
       "name": "Domantas Sabonis",
       "team": "SAC",
+      "conference": "West",
       "gp": 21,
       "min": 32.3,
       "pts": 14.7,
@@ -1047,12 +1116,14 @@
         "team success",
         "rim protection"
       ],
-      "rank": 35
+      "rank": 35,
+      "conferenceRank": 19
     },
     {
       "id": 3064514,
       "name": "Julius Randle",
       "team": "BKN",
+      "conference": "East",
       "gp": 22,
       "min": 33.6,
       "pts": 22.0,
@@ -1078,12 +1149,14 @@
         "team success",
         "rim protection"
       ],
-      "rank": 36
+      "rank": 36,
+      "conferenceRank": 17
     },
     {
       "id": 4903027,
       "name": "Cedric Coward",
       "team": "MEM",
+      "conference": "West",
       "gp": 24,
       "min": 29.1,
       "pts": 15.6,
@@ -1108,12 +1181,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 37
+      "rank": 37,
+      "conferenceRank": 20
     },
     {
       "id": 5175737,
       "name": "Yaxel Lendeborg",
       "team": "GS",
+      "conference": "West",
       "gp": 22,
       "min": 31.8,
       "pts": 18.9,
@@ -1135,12 +1210,14 @@
         "scoring"
       ],
       "watch": [],
-      "rank": 38
+      "rank": 38,
+      "conferenceRank": 21
     },
     {
       "id": 5041935,
       "name": "Cameron Boozer",
       "team": "MEM",
+      "conference": "West",
       "gp": 16,
       "min": 30.9,
       "pts": 16.6,
@@ -1165,12 +1242,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 39
+      "rank": 39,
+      "conferenceRank": 22
     },
     {
       "id": 4251,
       "name": "Paul George",
       "team": "BOS",
+      "conference": "East",
       "gp": 20,
       "min": 30.5,
       "pts": 18.6,
@@ -1194,12 +1273,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 40
+      "rank": 40,
+      "conferenceRank": 18
     },
     {
       "id": 4433627,
       "name": "Keyonte George",
       "team": "UTAH",
+      "conference": "West",
       "gp": 23,
       "min": 34.2,
       "pts": 21.0,
@@ -1223,12 +1304,14 @@
       "watch": [
         "team success"
       ],
-      "rank": 41
+      "rank": 41,
+      "conferenceRank": 23
     },
     {
       "id": 5124612,
       "name": "VJ Edgecombe",
       "team": "PHI",
+      "conference": "East",
       "gp": 23,
       "min": 34.1,
       "pts": 14.1,
@@ -1253,12 +1336,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 42
+      "rank": 42,
+      "conferenceRank": 19
     },
     {
       "id": 5105565,
       "name": "Donovan Clingan",
       "team": "POR",
+      "conference": "West",
       "gp": 23,
       "min": 27.3,
       "pts": 11.6,
@@ -1285,12 +1370,14 @@
       "watch": [
         "free-throw shooting"
       ],
-      "rank": 43
+      "rank": 43,
+      "conferenceRank": 24
     },
     {
       "id": 3917376,
       "name": "Jaylen Brown",
       "team": "PHI",
+      "conference": "East",
       "gp": 16,
       "min": 33.2,
       "pts": 21.4,
@@ -1315,12 +1402,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 44
+      "rank": 44,
+      "conferenceRank": 20
     },
     {
       "id": 4869342,
       "name": "Dyson Daniels",
       "team": "ATL",
+      "conference": "East",
       "gp": 23,
       "min": 32.6,
       "pts": 9.8,
@@ -1347,12 +1436,14 @@
         "free-throw shooting",
         "three-point shooting"
       ],
-      "rank": 45
+      "rank": 45,
+      "conferenceRank": 21
     },
     {
       "id": 3149673,
       "name": "Pascal Siakam",
       "team": "IND",
+      "conference": "East",
       "gp": 22,
       "min": 31.7,
       "pts": 22.7,
@@ -1375,12 +1466,14 @@
       "watch": [
         "rim protection"
       ],
-      "rank": 46
+      "rank": 46,
+      "conferenceRank": 22
     },
     {
       "id": 4684742,
       "name": "Ausar Thompson",
       "team": "DET",
+      "conference": "East",
       "gp": 21,
       "min": 30.0,
       "pts": 11.1,
@@ -1407,12 +1500,14 @@
       "watch": [
         "three-point shooting"
       ],
-      "rank": 47
+      "rank": 47,
+      "conferenceRank": 23
     },
     {
       "id": 4065733,
       "name": "Ty Jerome",
       "team": "MEM",
+      "conference": "West",
       "gp": 19,
       "min": 29.2,
       "pts": 21.9,
@@ -1437,12 +1532,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 48
+      "rank": 48,
+      "conferenceRank": 25
     },
     {
       "id": 5037871,
       "name": "Dylan Harper",
       "team": "SA",
+      "conference": "West",
       "gp": 20,
       "min": 30.0,
       "pts": 18.9,
@@ -1469,12 +1566,14 @@
       "watch": [
         "rim protection"
       ],
-      "rank": 49
+      "rank": 49,
+      "conferenceRank": 26
     },
     {
       "id": 4432816,
       "name": "LaMelo Ball",
       "team": "MIN",
+      "conference": "West",
       "gp": 19,
       "min": 28.4,
       "pts": 17.3,
@@ -1499,12 +1598,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 50
+      "rank": 50,
+      "conferenceRank": 27
     },
     {
       "id": 3992,
       "name": "James Harden",
       "team": "CLE",
+      "conference": "East",
       "gp": 21,
       "min": 33.9,
       "pts": 18.8,
@@ -1529,12 +1630,14 @@
       "watch": [
         "shooting efficiency"
       ],
-      "rank": 51
+      "rank": 51,
+      "conferenceRank": 24
     },
     {
       "id": 4066328,
       "name": "Jarrett Allen",
       "team": "CLE",
+      "conference": "East",
       "gp": 20,
       "min": 28.3,
       "pts": 13.4,
@@ -1558,12 +1661,14 @@
         "rebounding"
       ],
       "watch": [],
-      "rank": 52
+      "rank": 52,
+      "conferenceRank": 25
     },
     {
       "id": 4395725,
       "name": "Tyler Herro",
       "team": "MIL",
+      "conference": "East",
       "gp": 22,
       "min": 31.6,
       "pts": 21.8,
@@ -1587,12 +1692,14 @@
       "watch": [
         "team success"
       ],
-      "rank": 53
+      "rank": 53,
+      "conferenceRank": 26
     },
     {
       "id": 4433083,
       "name": "Cam Spencer",
       "team": "MEM",
+      "conference": "West",
       "gp": 25,
       "min": 24.5,
       "pts": 12.8,
@@ -1618,12 +1725,14 @@
         "strong availability"
       ],
       "watch": [],
-      "rank": 54
+      "rank": 54,
+      "conferenceRank": 28
     },
     {
       "id": 5174563,
       "name": "Kyshawn George",
       "team": "WSH",
+      "conference": "East",
       "gp": 23,
       "min": 33.8,
       "pts": 18.1,
@@ -1646,12 +1755,14 @@
         "playmaking"
       ],
       "watch": [],
-      "rank": 55
+      "rank": 55,
+      "conferenceRank": 27
     },
     {
       "id": 6442,
       "name": "Kyrie Irving",
       "team": "DAL",
+      "conference": "West",
       "gp": 18,
       "min": 31.2,
       "pts": 20.3,
@@ -1675,12 +1786,14 @@
         "steals"
       ],
       "watch": [],
-      "rank": 56
+      "rank": 56,
+      "conferenceRank": 29
     },
     {
       "id": 4432639,
       "name": "Jabari Smith Jr.",
       "team": "HOU",
+      "conference": "West",
       "gp": 23,
       "min": 32.6,
       "pts": 15.7,
@@ -1705,12 +1818,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 57
+      "rank": 57,
+      "conferenceRank": 30
     },
     {
       "id": 4278049,
       "name": "Daniel Gafford",
       "team": "DAL",
+      "conference": "West",
       "gp": 22,
       "min": 23.1,
       "pts": 9.5,
@@ -1735,12 +1850,14 @@
       "watch": [
         "free-throw shooting"
       ],
-      "rank": 58
+      "rank": 58,
+      "conferenceRank": 31
     },
     {
       "id": 5144091,
       "name": "Jeremiah Fears",
       "team": "NO",
+      "conference": "West",
       "gp": 24,
       "min": 31.1,
       "pts": 16.0,
@@ -1765,12 +1882,14 @@
       "watch": [
         "team success"
       ],
-      "rank": 59
+      "rank": 59,
+      "conferenceRank": 32
     },
     {
       "id": 4396907,
       "name": "Darius Garland",
       "team": "LAC",
+      "conference": "West",
       "gp": 22,
       "min": 32.3,
       "pts": 19.7,
@@ -1796,12 +1915,14 @@
         "team success",
         "rebounding"
       ],
-      "rank": 60
+      "rank": 60,
+      "conferenceRank": 33
     },
     {
       "id": 4066259,
       "name": "De'Aaron Fox",
       "team": "SA",
+      "conference": "West",
       "gp": 22,
       "min": 29.6,
       "pts": 12.7,
@@ -1824,12 +1945,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 61
+      "rank": 61,
+      "conferenceRank": 34
     },
     {
       "id": 4431680,
       "name": "Onyeka Okongwu",
       "team": "ATL",
+      "conference": "East",
       "gp": 23,
       "min": 31.2,
       "pts": 13.8,
@@ -1852,12 +1975,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 62
+      "rank": 62,
+      "conferenceRank": 28
     },
     {
       "id": 4395724,
       "name": "Immanuel Quickley",
       "team": "TOR",
+      "conference": "East",
       "gp": 19,
       "min": 32.4,
       "pts": 17.2,
@@ -1881,12 +2006,14 @@
       "watch": [
         "rim protection"
       ],
-      "rank": 63
+      "rank": 63,
+      "conferenceRank": 29
     },
     {
       "id": 4278039,
       "name": "Nickeil Alexander-Walker",
       "team": "ATL",
+      "conference": "East",
       "gp": 23,
       "min": 31.7,
       "pts": 20.3,
@@ -1912,12 +2039,14 @@
       "watch": [
         "shooting efficiency"
       ],
-      "rank": 64
+      "rank": 64,
+      "conferenceRank": 30
     },
     {
       "id": 4278562,
       "name": "Paul Reed",
       "team": "DET",
+      "conference": "East",
       "gp": 21,
       "min": 25.2,
       "pts": 11.3,
@@ -1942,12 +2071,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 65
+      "rank": 65,
+      "conferenceRank": 31
     },
     {
       "id": 4397424,
       "name": "Neemias Queta",
       "team": "BOS",
+      "conference": "East",
       "gp": 23,
       "min": 23.6,
       "pts": 10.5,
@@ -1975,12 +2106,14 @@
         "steals",
         "free-throw shooting"
       ],
-      "rank": 66
+      "rank": 66,
+      "conferenceRank": 32
     },
     {
       "id": 4278104,
       "name": "Michael Porter Jr.",
       "team": "BKN",
+      "conference": "East",
       "gp": 21,
       "min": 33.5,
       "pts": 20.3,
@@ -2005,12 +2138,14 @@
       "watch": [
         "team success"
       ],
-      "rank": 67
+      "rank": 67,
+      "conferenceRank": 33
     },
     {
       "id": 4712849,
       "name": "Anthony Black",
       "team": "ORL",
+      "conference": "East",
       "gp": 17,
       "min": 31.7,
       "pts": 14.1,
@@ -2033,12 +2168,14 @@
         "rim protection"
       ],
       "watch": [],
-      "rank": 68
+      "rank": 68,
+      "conferenceRank": 34
     },
     {
       "id": 4871145,
       "name": "Josh Giddey",
       "team": "CHI",
+      "conference": "East",
       "gp": 20,
       "min": 28.6,
       "pts": 10.3,
@@ -2063,12 +2200,14 @@
         "steals",
         "free-throw shooting"
       ],
-      "rank": 69
+      "rank": 69,
+      "conferenceRank": 35
     },
     {
       "id": 6606,
       "name": "Damian Lillard",
       "team": "POR",
+      "conference": "West",
       "gp": 18,
       "min": 29.9,
       "pts": 20.9,
@@ -2095,12 +2234,14 @@
       "watch": [
         "shooting efficiency"
       ],
-      "rank": 70
+      "rank": 70,
+      "conferenceRank": 35
     },
     {
       "id": 4433247,
       "name": "Jonathan Kuminga",
       "team": "MIN",
+      "conference": "West",
       "gp": 23,
       "min": 32.0,
       "pts": 14.1,
@@ -2124,12 +2265,14 @@
       "watch": [
         "free-throw shooting"
       ],
-      "rank": 71
+      "rank": 71,
+      "conferenceRank": 36
     },
     {
       "id": 3995,
       "name": "Jrue Holiday",
       "team": "POR",
+      "conference": "West",
       "gp": 22,
       "min": 28.0,
       "pts": 13.8,
@@ -2154,12 +2297,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 72
+      "rank": 72,
+      "conferenceRank": 37
     },
     {
       "id": 3078576,
       "name": "Derrick White",
       "team": "BOS",
+      "conference": "East",
       "gp": 23,
       "min": 30.0,
       "pts": 12.8,
@@ -2184,12 +2329,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 73
+      "rank": 73,
+      "conferenceRank": 36
     },
     {
       "id": 4432194,
       "name": "Day'Ron Sharpe",
       "team": "BKN",
+      "conference": "East",
       "gp": 22,
       "min": 24.9,
       "pts": 9.3,
@@ -2215,12 +2362,14 @@
       "watch": [
         "team success"
       ],
-      "rank": 74
+      "rank": 74,
+      "conferenceRank": 37
     },
     {
       "id": 4900671,
       "name": "Ajay Mitchell",
       "team": "OKC",
+      "conference": "West",
       "gp": 21,
       "min": 29.3,
       "pts": 17.2,
@@ -2243,12 +2392,14 @@
         "steals"
       ],
       "watch": [],
-      "rank": 75
+      "rank": 75,
+      "conferenceRank": 38
     },
     {
       "id": 4066320,
       "name": "Desmond Bane",
       "team": "ORL",
+      "conference": "East",
       "gp": 20,
       "min": 34.5,
       "pts": 18.8,
@@ -2271,12 +2422,14 @@
         "steals"
       ],
       "watch": [],
-      "rank": 76
+      "rank": 76,
+      "conferenceRank": 38
     },
     {
       "id": 2991230,
       "name": "Fred VanVleet",
       "team": "HOU",
+      "conference": "West",
       "gp": 19,
       "min": 29.6,
       "pts": 13.3,
@@ -2300,12 +2453,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 77
+      "rank": 77,
+      "conferenceRank": 39
     },
     {
       "id": 4277847,
       "name": "Wendell Carter Jr.",
       "team": "ORL",
+      "conference": "East",
       "gp": 21,
       "min": 32.3,
       "pts": 12.4,
@@ -2328,12 +2483,14 @@
         "rim protection"
       ],
       "watch": [],
-      "rank": 78
+      "rank": 78,
+      "conferenceRank": 39
     },
     {
       "id": 4395625,
       "name": "RJ Barrett",
       "team": "TOR",
+      "conference": "East",
       "gp": 14,
       "min": 34.1,
       "pts": 20.9,
@@ -2359,12 +2516,14 @@
         "free-throw shooting",
         "steals"
       ],
-      "rank": 79
+      "rank": 79,
+      "conferenceRank": 40
     },
     {
       "id": 5041955,
       "name": "Darryn Peterson",
       "team": "UTAH",
+      "conference": "West",
       "gp": 24,
       "min": 31.1,
       "pts": 16.8,
@@ -2389,12 +2548,14 @@
       "watch": [
         "team success"
       ],
-      "rank": 80
+      "rank": 80,
+      "conferenceRank": 40
     },
     {
       "id": 4066383,
       "name": "Miles Bridges",
       "team": "PHX",
+      "conference": "West",
       "gp": 22,
       "min": 29.1,
       "pts": 14.0,
@@ -2415,12 +2576,14 @@
         "rebounding"
       ],
       "watch": [],
-      "rank": 81
+      "rank": 81,
+      "conferenceRank": 41
     },
     {
       "id": 5142718,
       "name": "AJ Dybantsa",
       "team": "WSH",
+      "conference": "East",
       "gp": 19,
       "min": 34.5,
       "pts": 17.4,
@@ -2443,12 +2606,14 @@
         "steals"
       ],
       "watch": [],
-      "rank": 82
+      "rank": 82,
+      "conferenceRank": 41
     },
     {
       "id": 4395630,
       "name": "Devin Vassell",
       "team": "SA",
+      "conference": "West",
       "gp": 23,
       "min": 31.0,
       "pts": 11.9,
@@ -2472,12 +2637,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 83
+      "rank": 83,
+      "conferenceRank": 42
     },
     {
       "id": 5107199,
       "name": "Daniss Jenkins",
       "team": "DET",
+      "conference": "East",
       "gp": 22,
       "min": 31.4,
       "pts": 14.2,
@@ -2503,12 +2670,14 @@
       "watch": [
         "rim protection"
       ],
-      "rank": 84
+      "rank": 84,
+      "conferenceRank": 42
     },
     {
       "id": 4709138,
       "name": "Brandin Podziemski",
       "team": "GS",
+      "conference": "West",
       "gp": 20,
       "min": 32.9,
       "pts": 16.2,
@@ -2529,12 +2698,14 @@
         "scoring"
       ],
       "watch": [],
-      "rank": 85
+      "rank": 85,
+      "conferenceRank": 43
     },
     {
       "id": 4431767,
       "name": "Christian Braun",
       "team": "DEN",
+      "conference": "West",
       "gp": 20,
       "min": 33.5,
       "pts": 13.3,
@@ -2555,12 +2726,14 @@
         "steals"
       ],
       "watch": [],
-      "rank": 86
+      "rank": 86,
+      "conferenceRank": 44
     },
     {
       "id": 5174983,
       "name": "Aday Mara",
       "team": "OKC",
+      "conference": "West",
       "gp": 18,
       "min": 22.4,
       "pts": 10.3,
@@ -2587,12 +2760,14 @@
         "free-throw shooting",
         "steals"
       ],
-      "rank": 87
+      "rank": 87,
+      "conferenceRank": 45
     },
     {
       "id": 4396971,
       "name": "Naz Reid",
       "team": "CHA",
+      "conference": "East",
       "gp": 21,
       "min": 32.4,
       "pts": 18.0,
@@ -2617,12 +2792,14 @@
         "team success",
         "shooting efficiency"
       ],
-      "rank": 88
+      "rank": 88,
+      "conferenceRank": 43
     },
     {
       "id": 3934719,
       "name": "OG Anunoby",
       "team": "NY",
+      "conference": "East",
       "gp": 18,
       "min": 34.1,
       "pts": 16.2,
@@ -2648,12 +2825,14 @@
       "watch": [
         "shooting efficiency"
       ],
-      "rank": 89
+      "rank": 89,
+      "conferenceRank": 44
     },
     {
       "id": 4395712,
       "name": "Andrew Nembhard",
       "team": "IND",
+      "conference": "East",
       "gp": 19,
       "min": 32.4,
       "pts": 14.2,
@@ -2676,12 +2855,14 @@
       "watch": [
         "rebounding"
       ],
-      "rank": 90
+      "rank": 90,
+      "conferenceRank": 45
     },
     {
       "id": 4222252,
       "name": "Isaiah Hartenstein",
       "team": "OKC",
+      "conference": "West",
       "gp": 23,
       "min": 26.4,
       "pts": 7.7,
@@ -2705,12 +2886,14 @@
       "watch": [
         "three-point shooting"
       ],
-      "rank": 91
+      "rank": 91,
+      "conferenceRank": 46
     },
     {
       "id": 4397189,
       "name": "Jalen Smith",
       "team": "CHI",
+      "conference": "East",
       "gp": 19,
       "min": 25.5,
       "pts": 13.7,
@@ -2733,12 +2916,14 @@
         "shooting efficiency"
       ],
       "watch": [],
-      "rank": 92
+      "rank": 92,
+      "conferenceRank": 46
     },
     {
       "id": 4433249,
       "name": "Moussa Diabate",
       "team": "CHA",
+      "conference": "East",
       "gp": 18,
       "min": 30.6,
       "pts": 10.3,
@@ -2765,12 +2950,14 @@
         "three-point shooting",
         "team success"
       ],
-      "rank": 93
+      "rank": 93,
+      "conferenceRank": 47
     },
     {
       "id": 4869780,
       "name": "Derik Queen",
       "team": "NO",
+      "conference": "West",
       "gp": 24,
       "min": 21.7,
       "pts": 12.0,
@@ -2794,12 +2981,14 @@
       "watch": [
         "team success"
       ],
-      "rank": 94
+      "rank": 94,
+      "conferenceRank": 47
     },
     {
       "id": 4066354,
       "name": "Payton Pritchard",
       "team": "BOS",
+      "conference": "East",
       "gp": 24,
       "min": 28.3,
       "pts": 13.7,
@@ -2825,12 +3014,14 @@
       "watch": [
         "rim protection"
       ],
-      "rank": 95
+      "rank": 95,
+      "conferenceRank": 48
     },
     {
       "id": 4397688,
       "name": "Trey Murphy III",
       "team": "NO",
+      "conference": "West",
       "gp": 15,
       "min": 32.8,
       "pts": 16.9,
@@ -2855,12 +3046,14 @@
       "watch": [
         "team success"
       ],
-      "rank": 96
+      "rank": 96,
+      "conferenceRank": 48
     },
     {
       "id": 4873138,
       "name": "Ace Bailey",
       "team": "UTAH",
+      "conference": "West",
       "gp": 24,
       "min": 30.8,
       "pts": 14.2,
@@ -2885,12 +3078,14 @@
       "watch": [
         "team success"
       ],
-      "rank": 97
+      "rank": 97,
+      "conferenceRank": 49
     },
     {
       "id": 4433192,
       "name": "Tari Eason",
       "team": "HOU",
+      "conference": "West",
       "gp": 23,
       "min": 23.6,
       "pts": 10.0,
@@ -2915,12 +3110,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 98
+      "rank": 98,
+      "conferenceRank": 50
     },
     {
       "id": 4600663,
       "name": "Zach Edey",
       "team": "MEM",
+      "conference": "West",
       "gp": 19,
       "min": 19.9,
       "pts": 8.4,
@@ -2948,12 +3145,14 @@
         "steals",
         "playmaking"
       ],
-      "rank": 99
+      "rank": 99,
+      "conferenceRank": 51
     },
     {
       "id": 3064440,
       "name": "Zach LaVine",
       "team": "SAC",
+      "conference": "West",
       "gp": 16,
       "min": 33.0,
       "pts": 20.3,
@@ -2976,12 +3175,14 @@
       "watch": [
         "team success"
       ],
-      "rank": 100
+      "rank": 100,
+      "conferenceRank": 52
     },
     {
       "id": 4432847,
       "name": "Terrence Shannon Jr.",
       "team": "MIN",
+      "conference": "West",
       "gp": 21,
       "min": 24.8,
       "pts": 13.7,
@@ -3005,12 +3206,14 @@
       "watch": [
         "rim protection"
       ],
-      "rank": 101
+      "rank": 101,
+      "conferenceRank": 53
     },
     {
       "id": 4433287,
       "name": "Brandon Miller",
       "team": "CHA",
+      "conference": "East",
       "gp": 19,
       "min": 31.4,
       "pts": 19.5,
@@ -3035,12 +3238,14 @@
         "shooting efficiency",
         "team success"
       ],
-      "rank": 102
+      "rank": 102,
+      "conferenceRank": 49
     },
     {
       "id": 4592492,
       "name": "Bones Hyland",
       "team": "MIN",
+      "conference": "West",
       "gp": 24,
       "min": 16.6,
       "pts": 11.7,
@@ -3065,12 +3270,14 @@
       "watch": [
         "rebounding"
       ],
-      "rank": 103
+      "rank": 103,
+      "conferenceRank": 54
     },
     {
       "id": 4711294,
       "name": "Matas Buzelis",
       "team": "CHI",
+      "conference": "East",
       "gp": 22,
       "min": 28.4,
       "pts": 16.0,
@@ -3093,12 +3300,14 @@
         "rim protection"
       ],
       "watch": [],
-      "rank": 104
+      "rank": 104,
+      "conferenceRank": 50
     },
     {
       "id": 4592479,
       "name": "Julian Champagnie",
       "team": "SA",
+      "conference": "West",
       "gp": 25,
       "min": 27.7,
       "pts": 10.8,
@@ -3121,12 +3330,14 @@
         "strong availability"
       ],
       "watch": [],
-      "rank": 105
+      "rank": 105,
+      "conferenceRank": 55
     },
     {
       "id": 3032976,
       "name": "Rudy Gobert",
       "team": "MIN",
+      "conference": "West",
       "gp": 22,
       "min": 29.6,
       "pts": 8.5,
@@ -3154,12 +3365,14 @@
         "three-point shooting",
         "free-throw shooting"
       ],
-      "rank": 106
+      "rank": 106,
+      "conferenceRank": 56
     },
     {
       "id": 2490149,
       "name": "CJ McCollum",
       "team": "ATL",
+      "conference": "East",
       "gp": 14,
       "min": 26.4,
       "pts": 14.5,
@@ -3182,12 +3395,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 107
+      "rank": 107,
+      "conferenceRank": 51
     },
     {
       "id": 4278078,
       "name": "P.J. Washington",
       "team": "DAL",
+      "conference": "West",
       "gp": 20,
       "min": 30.8,
       "pts": 13.9,
@@ -3209,12 +3424,14 @@
         "rim protection"
       ],
       "watch": [],
-      "rank": 108
+      "rank": 108,
+      "conferenceRank": 57
     },
     {
       "id": 3155526,
       "name": "Dillon Brooks",
       "team": "PHX",
+      "conference": "West",
       "gp": 22,
       "min": 29.5,
       "pts": 16.2,
@@ -3238,12 +3455,14 @@
       "watch": [
         "rim protection"
       ],
-      "rank": 109
+      "rank": 109,
+      "conferenceRank": 58
     },
     {
       "id": 4397183,
       "name": "Aaron Wiggins",
       "team": "ATL",
+      "conference": "East",
       "gp": 23,
       "min": 25.8,
       "pts": 14.1,
@@ -3266,12 +3485,14 @@
       "watch": [
         "free-throw shooting"
       ],
-      "rank": 110
+      "rank": 110,
+      "conferenceRank": 52
     },
     {
       "id": 4397014,
       "name": "Quentin Grimes",
       "team": "LAL",
+      "conference": "West",
       "gp": 21,
       "min": 28.1,
       "pts": 11.9,
@@ -3293,12 +3514,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 111
+      "rank": 111,
+      "conferenceRank": 59
     },
     {
       "id": 3448,
       "name": "Brook Lopez",
       "team": "LAC",
+      "conference": "West",
       "gp": 22,
       "min": 24.3,
       "pts": 14.0,
@@ -3322,12 +3545,14 @@
       "watch": [
         "team success"
       ],
-      "rank": 112
+      "rank": 112,
+      "conferenceRank": 60
     },
     {
       "id": 4601025,
       "name": "Pelle Larsson",
       "team": "MIA",
+      "conference": "East",
       "gp": 19,
       "min": 28.1,
       "pts": 10.9,
@@ -3353,12 +3578,14 @@
       "watch": [
         "rim protection"
       ],
-      "rank": 113
+      "rank": 113,
+      "conferenceRank": 53
     },
     {
       "id": 4431736,
       "name": "Toumani Camara",
       "team": "POR",
+      "conference": "West",
       "gp": 23,
       "min": 31.0,
       "pts": 12.3,
@@ -3380,12 +3607,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 114
+      "rank": 114,
+      "conferenceRank": 61
     },
     {
       "id": 4397136,
       "name": "Saddiq Bey",
       "team": "NO",
+      "conference": "West",
       "gp": 24,
       "min": 30.2,
       "pts": 15.0,
@@ -3409,12 +3638,14 @@
         "team success",
         "shooting efficiency"
       ],
-      "rank": 115
+      "rank": 115,
+      "conferenceRank": 62
     },
     {
       "id": 3062679,
       "name": "Josh Hart",
       "team": "NY",
+      "conference": "East",
       "gp": 18,
       "min": 31.6,
       "pts": 8.1,
@@ -3440,12 +3671,14 @@
         "shooting efficiency",
         "free-throw shooting"
       ],
-      "rank": 116
+      "rank": 116,
+      "conferenceRank": 54
     },
     {
       "id": 4066436,
       "name": "De'Anthony Melton",
       "team": "GS",
+      "conference": "West",
       "gp": 22,
       "min": 23.2,
       "pts": 9.6,
@@ -3468,12 +3701,14 @@
       "watch": [
         "shooting efficiency"
       ],
-      "rank": 117
+      "rank": 117,
+      "conferenceRank": 63
     },
     {
       "id": 3134908,
       "name": "Jakob Poeltl",
       "team": "TOR",
+      "conference": "East",
       "gp": 20,
       "min": 25.9,
       "pts": 9.9,
@@ -3498,12 +3733,14 @@
       "watch": [
         "three-point shooting"
       ],
-      "rank": 118
+      "rank": 118,
+      "conferenceRank": 55
     },
     {
       "id": 3908845,
       "name": "John Collins",
       "team": "DET",
+      "conference": "East",
       "gp": 22,
       "min": 25.7,
       "pts": 11.9,
@@ -3529,12 +3766,14 @@
       "watch": [
         "playmaking"
       ],
-      "rank": 119
+      "rank": 119,
+      "conferenceRank": 56
     },
     {
       "id": 5105623,
       "name": "Kel'el Ware",
       "team": "MIL",
+      "conference": "East",
       "gp": 24,
       "min": 21.0,
       "pts": 10.5,
@@ -3558,12 +3797,14 @@
       "watch": [
         "team success"
       ],
-      "rank": 120
+      "rank": 120,
+      "conferenceRank": 57
     },
     {
       "id": 4432848,
       "name": "Jaime Jaquez Jr.",
       "team": "MIL",
+      "conference": "East",
       "gp": 22,
       "min": 27.3,
       "pts": 14.2,
@@ -3587,12 +3828,14 @@
         "team success",
         "rim protection"
       ],
-      "rank": 121
+      "rank": 121,
+      "conferenceRank": 58
     },
     {
       "id": 4395626,
       "name": "Tre Jones",
       "team": "CHI",
+      "conference": "East",
       "gp": 22,
       "min": 20.4,
       "pts": 11.7,
@@ -3617,12 +3860,14 @@
       "watch": [
         "three-point shooting"
       ],
-      "rank": 122
+      "rank": 122,
+      "conferenceRank": 59
     },
     {
       "id": 4278585,
       "name": "Collin Gillespie",
       "team": "PHX",
+      "conference": "West",
       "gp": 22,
       "min": 25.3,
       "pts": 10.3,
@@ -3645,12 +3890,14 @@
       "watch": [
         "rim protection"
       ],
-      "rank": 123
+      "rank": 123,
+      "conferenceRank": 64
     },
     {
       "id": 3907498,
       "name": "Matisse Thybulle",
       "team": "LAL",
+      "conference": "West",
       "gp": 23,
       "min": 24.0,
       "pts": 7.1,
@@ -3676,12 +3923,14 @@
       "watch": [
         "playmaking"
       ],
-      "rank": 124
+      "rank": 124,
+      "conferenceRank": 65
     },
     {
       "id": 4591725,
       "name": "Ryan Rollins",
       "team": "MIL",
+      "conference": "East",
       "gp": 22,
       "min": 25.6,
       "pts": 11.5,
@@ -3706,12 +3955,14 @@
         "team success",
         "shooting efficiency"
       ],
-      "rank": 125
+      "rank": 125,
+      "conferenceRank": 60
     },
     {
       "id": 5160992,
       "name": "Alex Sarr",
       "team": "WSH",
+      "conference": "East",
       "gp": 22,
       "min": 26.1,
       "pts": 10.1,
@@ -3733,12 +3984,14 @@
         "rebounding"
       ],
       "watch": [],
-      "rank": 126
+      "rank": 126,
+      "conferenceRank": 61
     },
     {
       "id": 3157465,
       "name": "Duncan Robinson",
       "team": "DET",
+      "conference": "East",
       "gp": 15,
       "min": 29.7,
       "pts": 15.8,
@@ -3765,12 +4018,14 @@
       "watch": [
         "rebounding"
       ],
-      "rank": 127
+      "rank": 127,
+      "conferenceRank": 62
     },
     {
       "id": 2991350,
       "name": "Alex Caruso",
       "team": "OKC",
+      "conference": "West",
       "gp": 17,
       "min": 21.4,
       "pts": 9.2,
@@ -3793,12 +4048,14 @@
         "free-throw shooting"
       ],
       "watch": [],
-      "rank": 128
+      "rank": 128,
+      "conferenceRank": 66
     },
     {
       "id": 4576087,
       "name": "Peyton Watson",
       "team": "CLE",
+      "conference": "East",
       "gp": 19,
       "min": 28.0,
       "pts": 11.7,
@@ -3821,12 +4078,14 @@
       "watch": [
         "free-throw shooting"
       ],
-      "rank": 129
+      "rank": 129,
+      "conferenceRank": 63
     },
     {
       "id": 3135045,
       "name": "Grayson Allen",
       "team": "CHA",
+      "conference": "East",
       "gp": 17,
       "min": 27.5,
       "pts": 14.4,
@@ -3850,12 +4109,14 @@
       "watch": [
         "team success"
       ],
-      "rank": 130
+      "rank": 130,
+      "conferenceRank": 64
     },
     {
       "id": 6475,
       "name": "Klay Thompson",
       "team": "MIA",
+      "conference": "East",
       "gp": 21,
       "min": 24.7,
       "pts": 14.5,
@@ -3881,12 +4142,14 @@
         "steals",
         "rebounding"
       ],
-      "rank": 131
+      "rank": 131,
+      "conferenceRank": 65
     },
     {
       "id": 4702382,
       "name": "Tristan da Silva",
       "team": "ORL",
+      "conference": "East",
       "gp": 19,
       "min": 29.7,
       "pts": 14.8,
@@ -3909,12 +4172,14 @@
       "watch": [
         "steals"
       ],
-      "rank": 132
+      "rank": 132,
+      "conferenceRank": 66
     },
     {
       "id": 4066648,
       "name": "Rui Hachimura",
       "team": "LAC",
+      "conference": "West",
       "gp": 19,
       "min": 30.1,
       "pts": 14.3,
@@ -3937,12 +4202,14 @@
       "watch": [
         "team success"
       ],
-      "rank": 133
+      "rank": 133,
+      "conferenceRank": 67
     },
     {
       "id": 4017837,
       "name": "Ivica Zubac",
       "team": "IND",
+      "conference": "East",
       "gp": 18,
       "min": 24.8,
       "pts": 10.8,
@@ -3967,12 +4234,14 @@
         "three-point shooting",
         "steals"
       ],
-      "rank": 134
+      "rank": 134,
+      "conferenceRank": 67
     },
     {
       "id": 3138196,
       "name": "Cameron Johnson",
       "team": "DEN",
+      "conference": "West",
       "gp": 18,
       "min": 28.9,
       "pts": 12.3,
@@ -3995,12 +4264,14 @@
       "watch": [
         "rim protection"
       ],
-      "rank": 135
+      "rank": 135,
+      "conferenceRank": 68
     },
     {
       "id": 5112087,
       "name": "Jaylen Wells",
       "team": "MEM",
+      "conference": "West",
       "gp": 25,
       "min": 26.2,
       "pts": 10.9,
@@ -4023,12 +4294,14 @@
         "strong availability"
       ],
       "watch": [],
-      "rank": 136
+      "rank": 136,
+      "conferenceRank": 69
     },
     {
       "id": 4432241,
       "name": "Jamal Shead",
       "team": "TOR",
+      "conference": "East",
       "gp": 22,
       "min": 23.5,
       "pts": 8.1,
@@ -4052,12 +4325,14 @@
         "shooting efficiency",
         "rebounding"
       ],
-      "rank": 137
+      "rank": 137,
+      "conferenceRank": 68
     },
     {
       "id": 4395651,
       "name": "Coby White",
       "team": "CHA",
+      "conference": "East",
       "gp": 14,
       "min": 24.1,
       "pts": 17.6,
@@ -4081,12 +4356,14 @@
       "watch": [
         "team success"
       ],
-      "rank": 138
+      "rank": 138,
+      "conferenceRank": 69
     },
     {
       "id": 4395723,
       "name": "Keldon Johnson",
       "team": "SA",
+      "conference": "West",
       "gp": 25,
       "min": 23.3,
       "pts": 8.3,
@@ -4111,12 +4388,14 @@
       "watch": [
         "rim protection"
       ],
-      "rank": 139
+      "rank": 139,
+      "conferenceRank": 70
     },
     {
       "id": 3147657,
       "name": "Mikal Bridges",
       "team": "NY",
+      "conference": "East",
       "gp": 23,
       "min": 28.3,
       "pts": 9.7,
@@ -4137,12 +4416,14 @@
         "balanced statistical profile"
       ],
       "watch": [],
-      "rank": 140
+      "rank": 140,
+      "conferenceRank": 70
     },
     {
       "id": 2991139,
       "name": "Kris Dunn",
       "team": "LAC",
+      "conference": "West",
       "gp": 22,
       "min": 24.9,
       "pts": 6.8,
@@ -4165,12 +4446,14 @@
       "watch": [
         "team success"
       ],
-      "rank": 141
+      "rank": 141,
+      "conferenceRank": 71
     },
     {
       "id": 4397077,
       "name": "Jaxson Hayes",
       "team": "UTAH",
+      "conference": "West",
       "gp": 20,
       "min": 23.8,
       "pts": 9.6,
@@ -4196,12 +4479,14 @@
         "three-point shooting",
         "team success"
       ],
-      "rank": 142
+      "rank": 142,
+      "conferenceRank": 72
     },
     {
       "id": 4433137,
       "name": "Ziaire Williams",
       "team": "LAL",
+      "conference": "West",
       "gp": 20,
       "min": 22.7,
       "pts": 9.3,
@@ -4228,12 +4513,14 @@
       "watch": [
         "rim protection"
       ],
-      "rank": 143
+      "rank": 143,
+      "conferenceRank": 73
     },
     {
       "id": 5082206,
       "name": "Brayden Burries",
       "team": "MIL",
+      "conference": "East",
       "gp": 24,
       "min": 23.2,
       "pts": 11.5,
@@ -4256,12 +4543,14 @@
       "watch": [
         "team success"
       ],
-      "rank": 144
+      "rank": 144,
+      "conferenceRank": 71
     },
     {
       "id": 3133603,
       "name": "Kelly Oubre Jr.",
       "team": "IND",
+      "conference": "East",
       "gp": 21,
       "min": 25.5,
       "pts": 12.9,
@@ -4284,12 +4573,14 @@
       "watch": [
         "playmaking"
       ],
-      "rank": 145
+      "rank": 145,
+      "conferenceRank": 72
     },
     {
       "id": 4397886,
       "name": "Charles Bassey",
       "team": "GS",
+      "conference": "West",
       "gp": 20,
       "min": 17.1,
       "pts": 9.5,
@@ -4315,12 +4606,14 @@
         "three-point shooting",
         "playmaking"
       ],
-      "rank": 146
+      "rank": 146,
+      "conferenceRank": 74
     },
     {
       "id": 4066372,
       "name": "Kevin Huerter",
       "team": "DET",
+      "conference": "East",
       "gp": 21,
       "min": 27.2,
       "pts": 9.9,
@@ -4343,12 +4636,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 147
+      "rank": 147,
+      "conferenceRank": 73
     },
     {
       "id": 5093267,
       "name": "Collin Murray-Boyles",
       "team": "TOR",
+      "conference": "East",
       "gp": 19,
       "min": 23.4,
       "pts": 9.7,
@@ -4370,12 +4665,14 @@
         "steals"
       ],
       "watch": [],
-      "rank": 148
+      "rank": 148,
+      "conferenceRank": 74
     },
     {
       "id": 4432165,
       "name": "Jalen Suggs",
       "team": "ORL",
+      "conference": "East",
       "gp": 13,
       "min": 28.7,
       "pts": 9.0,
@@ -4399,12 +4696,14 @@
       "watch": [
         "shooting efficiency"
       ],
-      "rank": 149
+      "rank": 149,
+      "conferenceRank": 75
     },
     {
       "id": 4683778,
       "name": "Jared McCain",
       "team": "OKC",
+      "conference": "West",
       "gp": 23,
       "min": 28.1,
       "pts": 14.2,
@@ -4425,12 +4724,14 @@
         "balanced statistical profile"
       ],
       "watch": [],
-      "rank": 150
+      "rank": 150,
+      "conferenceRank": 75
     },
     {
       "id": 3064290,
       "name": "Aaron Gordon",
       "team": "DEN",
+      "conference": "West",
       "gp": 20,
       "min": 28.9,
       "pts": 10.8,
@@ -4451,12 +4752,14 @@
         "balanced statistical profile"
       ],
       "watch": [],
-      "rank": 151
+      "rank": 151,
+      "conferenceRank": 76
     },
     {
       "id": 3936099,
       "name": "Derrick Jones Jr.",
       "team": "LAC",
+      "conference": "West",
       "gp": 21,
       "min": 28.1,
       "pts": 11.0,
@@ -4483,12 +4786,14 @@
         "team success",
         "free-throw shooting"
       ],
-      "rank": 152
+      "rank": 152,
+      "conferenceRank": 77
     },
     {
       "id": 4278580,
       "name": "Sandro Mamukelashvili",
       "team": "LAL",
+      "conference": "West",
       "gp": 23,
       "min": 21.5,
       "pts": 8.7,
@@ -4510,12 +4815,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 153
+      "rank": 153,
+      "conferenceRank": 78
     },
     {
       "id": 4437244,
       "name": "Jalen Green",
       "team": "NO",
+      "conference": "West",
       "gp": 21,
       "min": 27.3,
       "pts": 13.3,
@@ -4538,12 +4845,14 @@
       "watch": [
         "team success"
       ],
-      "rank": 154
+      "rank": 154,
+      "conferenceRank": 79
     },
     {
       "id": 5279133,
       "name": "Joan Beringer",
       "team": "MIN",
+      "conference": "West",
       "gp": 24,
       "min": 17.9,
       "pts": 5.5,
@@ -4571,12 +4880,14 @@
         "three-point shooting",
         "playmaking"
       ],
-      "rank": 155
+      "rank": 155,
+      "conferenceRank": 80
     },
     {
       "id": 4711272,
       "name": "Reed Sheppard",
       "team": "HOU",
+      "conference": "West",
       "gp": 20,
       "min": 19.8,
       "pts": 9.6,
@@ -4601,12 +4912,14 @@
       "watch": [
         "rebounding"
       ],
-      "rank": 156
+      "rank": 156,
+      "conferenceRank": 81
     },
     {
       "id": 4592691,
       "name": "Jake LaRavia",
       "team": "LAL",
+      "conference": "West",
       "gp": 22,
       "min": 25.6,
       "pts": 6.4,
@@ -4631,12 +4944,14 @@
       "watch": [
         "free-throw shooting"
       ],
-      "rank": 157
+      "rank": 157,
+      "conferenceRank": 82
     },
     {
       "id": 3134907,
       "name": "Kyle Kuzma",
       "team": "MIL",
+      "conference": "East",
       "gp": 22,
       "min": 27.5,
       "pts": 12.9,
@@ -4660,12 +4975,14 @@
         "free-throw shooting",
         "team success"
       ],
-      "rank": 158
+      "rank": 158,
+      "conferenceRank": 76
     },
     {
       "id": 4278594,
       "name": "Naji Marshall",
       "team": "DAL",
+      "conference": "West",
       "gp": 19,
       "min": 23.0,
       "pts": 10.0,
@@ -4688,12 +5005,14 @@
       "watch": [
         "rim protection"
       ],
-      "rank": 159
+      "rank": 159,
+      "conferenceRank": 83
     },
     {
       "id": 4277919,
       "name": "Mo Bamba",
       "team": "UTAH",
+      "conference": "West",
       "gp": 17,
       "min": 19.3,
       "pts": 7.6,
@@ -4720,12 +5039,14 @@
         "free-throw shooting",
         "team success"
       ],
-      "rank": 160
+      "rank": 160,
+      "conferenceRank": 84
     },
     {
       "id": 5203685,
       "name": "Khaman Maluach",
       "team": "PHX",
+      "conference": "West",
       "gp": 22,
       "min": 19.0,
       "pts": 7.9,
@@ -4751,12 +5072,14 @@
         "steals",
         "playmaking"
       ],
-      "rank": 161
+      "rank": 161,
+      "conferenceRank": 85
     },
     {
       "id": 5041951,
       "name": "Meleek Thomas",
       "team": "CLE",
+      "conference": "East",
       "gp": 19,
       "min": 22.8,
       "pts": 12.3,
@@ -4778,12 +5101,14 @@
         "three-point shooting"
       ],
       "watch": [],
-      "rank": 162
+      "rank": 162,
+      "conferenceRank": 77
     },
     {
       "id": 4432170,
       "name": "Isaiah Jackson",
       "team": "LAC",
+      "conference": "West",
       "gp": 21,
       "min": 16.9,
       "pts": 7.9,
@@ -4808,12 +5133,14 @@
         "team success",
         "free-throw shooting"
       ],
-      "rank": 163
+      "rank": 163,
+      "conferenceRank": 86
     },
     {
       "id": 4592829,
       "name": "Quenton Jackson",
       "team": "IND",
+      "conference": "East",
       "gp": 21,
       "min": 21.0,
       "pts": 9.1,
@@ -4834,12 +5161,14 @@
         "steals"
       ],
       "watch": [],
-      "rank": 164
+      "rank": 164,
+      "conferenceRank": 78
     },
     {
       "id": 6589,
       "name": "Draymond Green",
       "team": "GS",
+      "conference": "West",
       "gp": 19,
       "min": 25.7,
       "pts": 4.1,
@@ -4863,12 +5192,14 @@
         "free-throw shooting",
         "shooting efficiency"
       ],
-      "rank": 165
+      "rank": 165,
+      "conferenceRank": 87
     },
     {
       "id": 3914044,
       "name": "Landry Shamet",
       "team": "NY",
+      "conference": "East",
       "gp": 23,
       "min": 28.0,
       "pts": 11.3,
@@ -4892,12 +5223,14 @@
         "rebounding",
         "rim protection"
       ],
-      "rank": 166
+      "rank": 166,
+      "conferenceRank": 79
     },
     {
       "id": 4065732,
       "name": "De'Andre Hunter",
       "team": "SAC",
+      "conference": "West",
       "gp": 20,
       "min": 34.2,
       "pts": 14.5,
@@ -4920,12 +5253,14 @@
       "watch": [
         "team success"
       ],
-      "rank": 167
+      "rank": 167,
+      "conferenceRank": 88
     },
     {
       "id": 3133628,
       "name": "Myles Turner",
       "team": "MIL",
+      "conference": "East",
       "gp": 19,
       "min": 26.2,
       "pts": 7.9,
@@ -4951,12 +5286,14 @@
         "team success",
         "shooting efficiency"
       ],
-      "rank": 168
+      "rank": 168,
+      "conferenceRank": 80
     },
     {
       "id": 3138160,
       "name": "Caleb Martin",
       "team": "DAL",
+      "conference": "West",
       "gp": 15,
       "min": 21.9,
       "pts": 6.5,
@@ -4981,12 +5318,14 @@
       "watch": [
         "rim protection"
       ],
-      "rank": 169
+      "rank": 169,
+      "conferenceRank": 89
     },
     {
       "id": 5105839,
       "name": "Brice Sensabaugh",
       "team": "UTAH",
+      "conference": "West",
       "gp": 24,
       "min": 20.2,
       "pts": 11.4,
@@ -5009,12 +5348,14 @@
       "watch": [
         "team success"
       ],
-      "rank": 170
+      "rank": 170,
+      "conferenceRank": 90
     },
     {
       "id": 4432810,
       "name": "Isaiah Stewart",
       "team": "MEM",
+      "conference": "West",
       "gp": 19,
       "min": 18.7,
       "pts": 10.4,
@@ -5041,12 +5382,14 @@
         "steals",
         "playmaking"
       ],
-      "rank": 171
+      "rank": 171,
+      "conferenceRank": 91
     },
     {
       "id": 4684272,
       "name": "Ja'Kobe Walter",
       "team": "TOR",
+      "conference": "East",
       "gp": 22,
       "min": 31.0,
       "pts": 11.3,
@@ -5069,12 +5412,14 @@
       "watch": [
         "shooting efficiency"
       ],
-      "rank": 172
+      "rank": 172,
+      "conferenceRank": 81
     },
     {
       "id": 4683678,
       "name": "Scoot Henderson",
       "team": "POR",
+      "conference": "West",
       "gp": 23,
       "min": 25.1,
       "pts": 11.7,
@@ -5098,12 +5443,14 @@
       "watch": [
         "shooting efficiency"
       ],
-      "rank": 173
+      "rank": 173,
+      "conferenceRank": 92
     },
     {
       "id": 2990984,
       "name": "Buddy Hield",
       "team": "CHI",
+      "conference": "East",
       "gp": 20,
       "min": 20.0,
       "pts": 10.8,
@@ -5126,12 +5473,14 @@
       "watch": [
         "rim protection"
       ],
-      "rank": 174
+      "rank": 174,
+      "conferenceRank": 82
     },
     {
       "id": 5211175,
       "name": "Zaccharie Risacher",
       "team": "DAL",
+      "conference": "West",
       "gp": 22,
       "min": 24.0,
       "pts": 8.6,
@@ -5154,12 +5503,14 @@
       "watch": [
         "free-throw shooting"
       ],
-      "rank": 175
+      "rank": 175,
+      "conferenceRank": 93
     },
     {
       "id": 5149077,
       "name": "Kingston Flemings",
       "team": "ATL",
+      "conference": "East",
       "gp": 19,
       "min": 23.3,
       "pts": 6.9,
@@ -5181,12 +5532,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 176
+      "rank": 176,
+      "conferenceRank": 83
     },
     {
       "id": 4066211,
       "name": "Robert Williams III",
       "team": "POR",
+      "conference": "West",
       "gp": 17,
       "min": 16.6,
       "pts": 6.1,
@@ -5214,12 +5567,14 @@
         "three-point shooting",
         "playmaking"
       ],
-      "rank": 177
+      "rank": 177,
+      "conferenceRank": 94
     },
     {
       "id": 5279130,
       "name": "Nolan Traore",
       "team": "BKN",
+      "conference": "East",
       "gp": 14,
       "min": 22.3,
       "pts": 12.9,
@@ -5243,12 +5598,14 @@
         "rebounding",
         "team success"
       ],
-      "rank": 178
+      "rank": 178,
+      "conferenceRank": 84
     },
     {
       "id": 4277811,
       "name": "Collin Sexton",
       "team": "LAL",
+      "conference": "West",
       "gp": 22,
       "min": 17.5,
       "pts": 10.0,
@@ -5272,12 +5629,14 @@
       "watch": [
         "rebounding"
       ],
-      "rank": 179
+      "rank": 179,
+      "conferenceRank": 95
     },
     {
       "id": 5101761,
       "name": "Mikel Brown Jr.",
       "team": "BKN",
+      "conference": "East",
       "gp": 18,
       "min": 24.6,
       "pts": 12.8,
@@ -5301,12 +5660,14 @@
         "shooting efficiency",
         "team success"
       ],
-      "rank": 180
+      "rank": 180,
+      "conferenceRank": 85
     },
     {
       "id": 3150844,
       "name": "Moritz Wagner",
       "team": "BKN",
+      "conference": "East",
       "gp": 17,
       "min": 17.1,
       "pts": 9.5,
@@ -5331,12 +5692,14 @@
         "team success",
         "rim protection"
       ],
-      "rank": 181
+      "rank": 181,
+      "conferenceRank": 86
     },
     {
       "id": 4397020,
       "name": "Luguentz Dort",
       "team": "ATL",
+      "conference": "East",
       "gp": 22,
       "min": 24.5,
       "pts": 9.8,
@@ -5360,12 +5723,14 @@
       "watch": [
         "shooting efficiency"
       ],
-      "rank": 182
+      "rank": 182,
+      "conferenceRank": 87
     },
     {
       "id": 4277956,
       "name": "Jordan Poole",
       "team": "NO",
+      "conference": "West",
       "gp": 18,
       "min": 22.2,
       "pts": 12.9,
@@ -5389,12 +5754,14 @@
         "rebounding",
         "team success"
       ],
-      "rank": 183
+      "rank": 183,
+      "conferenceRank": 96
     },
     {
       "id": 2581018,
       "name": "Kentavious Caldwell-Pope",
       "team": "PHI",
+      "conference": "East",
       "gp": 24,
       "min": 24.0,
       "pts": 6.2,
@@ -5417,12 +5784,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 184
+      "rank": 184,
+      "conferenceRank": 88
     },
     {
       "id": 3133626,
       "name": "Kenrich Williams",
       "team": "OKC",
+      "conference": "West",
       "gp": 23,
       "min": 21.9,
       "pts": 8.6,
@@ -5445,12 +5814,14 @@
       "watch": [
         "free-throw shooting"
       ],
-      "rank": 185
+      "rank": 185,
+      "conferenceRank": 97
     },
     {
       "id": 4781746,
       "name": "Javon Small",
       "team": "MEM",
+      "conference": "West",
       "gp": 17,
       "min": 18.6,
       "pts": 8.1,
@@ -5477,12 +5848,14 @@
         "shooting efficiency",
         "rim protection"
       ],
-      "rank": 186
+      "rank": 186,
+      "conferenceRank": 98
     },
     {
       "id": 3136196,
       "name": "Trey Lyles",
       "team": "MIN",
+      "conference": "West",
       "gp": 24,
       "min": 20.3,
       "pts": 7.1,
@@ -5507,12 +5880,14 @@
         "steals",
         "free-throw shooting"
       ],
-      "rank": 187
+      "rank": 187,
+      "conferenceRank": 99
     },
     {
       "id": 3059319,
       "name": "Andrew Wiggins",
       "team": "MIA",
+      "conference": "East",
       "gp": 22,
       "min": 25.0,
       "pts": 8.8,
@@ -5536,12 +5911,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 188
+      "rank": 188,
+      "conferenceRank": 89
     },
     {
       "id": 4278402,
       "name": "Jordan Goodwin",
       "team": "PHX",
+      "conference": "West",
       "gp": 18,
       "min": 20.5,
       "pts": 7.7,
@@ -5565,12 +5942,14 @@
         "shooting efficiency",
         "rim protection"
       ],
-      "rank": 189
+      "rank": 189,
+      "conferenceRank": 100
     },
     {
       "id": 5081727,
       "name": "Sidy Cissoko",
       "team": "POR",
+      "conference": "West",
       "gp": 23,
       "min": 25.5,
       "pts": 7.8,
@@ -5592,12 +5971,14 @@
         "winning team"
       ],
       "watch": [],
-      "rank": 190
+      "rank": 190,
+      "conferenceRank": 101
     },
     {
       "id": 3064482,
       "name": "Bobby Portis",
       "team": "MIA",
+      "conference": "East",
       "gp": 22,
       "min": 18.9,
       "pts": 7.5,
@@ -5621,12 +6002,14 @@
       "watch": [
         "shooting efficiency"
       ],
-      "rank": 191
+      "rank": 191,
+      "conferenceRank": 90
     },
     {
       "id": 2991070,
       "name": "Jerami Grant",
       "team": "MEM",
+      "conference": "West",
       "gp": 15,
       "min": 22.3,
       "pts": 10.6,
@@ -5652,12 +6035,14 @@
       "watch": [
         "rebounding"
       ],
-      "rank": 192
+      "rank": 192,
+      "conferenceRank": 102
     },
     {
       "id": 4684806,
       "name": "Taylor Hendricks",
       "team": "MEM",
+      "conference": "West",
       "gp": 20,
       "min": 18.1,
       "pts": 8.7,
@@ -5682,12 +6067,14 @@
       "watch": [
         "playmaking"
       ],
-      "rank": 193
+      "rank": 193,
+      "conferenceRank": 103
     },
     {
       "id": 5107173,
       "name": "Danny Wolf",
       "team": "BKN",
+      "conference": "East",
       "gp": 17,
       "min": 23.4,
       "pts": 9.5,
@@ -5711,12 +6098,14 @@
         "steals",
         "team success"
       ],
-      "rank": 194
+      "rank": 194,
+      "conferenceRank": 91
     },
     {
       "id": 4601023,
       "name": "Oso Ighodaro",
       "team": "PHX",
+      "conference": "West",
       "gp": 20,
       "min": 23.6,
       "pts": 6.2,
@@ -5740,12 +6129,14 @@
         "three-point shooting",
         "free-throw shooting"
       ],
-      "rank": 195
+      "rank": 195,
+      "conferenceRank": 104
     },
     {
       "id": 4396909,
       "name": "Aaron Nesmith",
       "team": "IND",
+      "conference": "East",
       "gp": 20,
       "min": 28.3,
       "pts": 11.2,
@@ -5768,12 +6159,14 @@
       "watch": [
         "shooting efficiency"
       ],
-      "rank": 196
+      "rank": 196,
+      "conferenceRank": 92
     },
     {
       "id": 4351851,
       "name": "Anfernee Simons",
       "team": "PHI",
+      "conference": "East",
       "gp": 24,
       "min": 22.0,
       "pts": 10.0,
@@ -5799,12 +6192,14 @@
         "rebounding",
         "rim protection"
       ],
-      "rank": 197
+      "rank": 197,
+      "conferenceRank": 93
     },
     {
       "id": 4431679,
       "name": "Precious Achiuwa",
       "team": "SAC",
+      "conference": "West",
       "gp": 19,
       "min": 23.0,
       "pts": 9.6,
@@ -5829,12 +6224,14 @@
         "team success",
         "free-throw shooting"
       ],
-      "rank": 198
+      "rank": 198,
+      "conferenceRank": 105
     },
     {
       "id": 4278355,
       "name": "Obi Toppin",
       "team": "IND",
+      "conference": "East",
       "gp": 20,
       "min": 20.3,
       "pts": 11.2,
@@ -5857,12 +6254,14 @@
       "watch": [
         "steals"
       ],
-      "rank": 199
+      "rank": 199,
+      "conferenceRank": 94
     },
     {
       "id": 4593841,
       "name": "Baylor Scheierman",
       "team": "BOS",
+      "conference": "East",
       "gp": 24,
       "min": 18.6,
       "pts": 5.8,
@@ -5888,12 +6287,14 @@
         "rim protection",
         "shooting efficiency"
       ],
-      "rank": 200
+      "rank": 200,
+      "conferenceRank": 95
     },
     {
       "id": 2995706,
       "name": "Mario Hezonja",
       "team": "CLE",
+      "conference": "East",
       "gp": 22,
       "min": 17.8,
       "pts": 8.0,
@@ -5917,12 +6318,14 @@
         "free-throw shooting",
         "rim protection"
       ],
-      "rank": 201
+      "rank": 201,
+      "conferenceRank": 96
     },
     {
       "id": 4065804,
       "name": "Sam Hauser",
       "team": "BOS",
+      "conference": "East",
       "gp": 24,
       "min": 20.6,
       "pts": 7.6,
@@ -5946,12 +6349,14 @@
       "watch": [
         "playmaking"
       ],
-      "rank": 202
+      "rank": 202,
+      "conferenceRank": 97
     },
     {
       "id": 4351852,
       "name": "Mitchell Robinson",
       "team": "BOS",
+      "conference": "East",
       "gp": 18,
       "min": 18.2,
       "pts": 5.0,
@@ -5979,12 +6384,14 @@
         "free-throw shooting",
         "three-point shooting"
       ],
-      "rank": 203
+      "rank": 203,
+      "conferenceRank": 98
     },
     {
       "id": 5241364,
       "name": "Bennett Stirtz",
       "team": "OKC",
+      "conference": "West",
       "gp": 23,
       "min": 19.3,
       "pts": 8.2,
@@ -6008,12 +6415,14 @@
       "watch": [
         "rebounding"
       ],
-      "rank": 204
+      "rank": 204,
+      "conferenceRank": 106
     },
     {
       "id": 4997536,
       "name": "Gui Santos",
       "team": "GS",
+      "conference": "West",
       "gp": 19,
       "min": 19.2,
       "pts": 7.8,
@@ -6034,12 +6443,14 @@
         "balanced statistical profile"
       ],
       "watch": [],
-      "rank": 205
+      "rank": 205,
+      "conferenceRank": 107
     },
     {
       "id": 5254165,
       "name": "Keaton Wagler",
       "team": "LAC",
+      "conference": "West",
       "gp": 22,
       "min": 21.1,
       "pts": 11.2,
@@ -6063,12 +6474,14 @@
         "shooting efficiency",
         "team success"
       ],
-      "rank": 206
+      "rank": 206,
+      "conferenceRank": 108
     },
     {
       "id": 4896372,
       "name": "Walter Clayton Jr.",
       "team": "DAL",
+      "conference": "West",
       "gp": 21,
       "min": 17.2,
       "pts": 6.8,
@@ -6091,12 +6504,14 @@
       "watch": [
         "rim protection"
       ],
-      "rank": 207
+      "rank": 207,
+      "conferenceRank": 109
     },
     {
       "id": 2990992,
       "name": "Marcus Smart",
       "team": "HOU",
+      "conference": "West",
       "gp": 17,
       "min": 22.1,
       "pts": 6.5,
@@ -6120,12 +6535,14 @@
       "watch": [
         "shooting efficiency"
       ],
-      "rank": 208
+      "rank": 208,
+      "conferenceRank": 110
     },
     {
       "id": 4397040,
       "name": "Brandon Williams",
       "team": "GS",
+      "conference": "West",
       "gp": 15,
       "min": 15.6,
       "pts": 10.7,
@@ -6148,12 +6565,14 @@
       "watch": [
         "rebounding"
       ],
-      "rank": 209
+      "rank": 209,
+      "conferenceRank": 111
     },
     {
       "id": 5023693,
       "name": "Tyrese Proctor",
       "team": "CLE",
+      "conference": "East",
       "gp": 22,
       "min": 20.1,
       "pts": 8.1,
@@ -6177,12 +6596,14 @@
         "steals",
         "rim protection"
       ],
-      "rank": 210
+      "rank": 210,
+      "conferenceRank": 99
     },
     {
       "id": 4280151,
       "name": "Corey Kispert",
       "team": "ATL",
+      "conference": "East",
       "gp": 16,
       "min": 14.2,
       "pts": 9.1,
@@ -6207,12 +6628,14 @@
         "steals",
         "playmaking"
       ],
-      "rank": 211
+      "rank": 211,
+      "conferenceRank": 100
     },
     {
       "id": 4066757,
       "name": "Sam Merrill",
       "team": "CLE",
+      "conference": "East",
       "gp": 17,
       "min": 23.8,
       "pts": 8.3,
@@ -6233,12 +6656,14 @@
         "free-throw shooting"
       ],
       "watch": [],
-      "rank": 212
+      "rank": 212,
+      "conferenceRank": 101
     },
     {
       "id": 4432446,
       "name": "Jabari Walker",
       "team": "PHI",
+      "conference": "East",
       "gp": 20,
       "min": 15.4,
       "pts": 6.4,
@@ -6263,12 +6688,14 @@
         "steals",
         "playmaking"
       ],
-      "rank": 213
+      "rank": 213,
+      "conferenceRank": 102
     },
     {
       "id": 4576060,
       "name": "Ryan Kalkbrenner",
       "team": "CHA",
+      "conference": "East",
       "gp": 20,
       "min": 17.6,
       "pts": 4.5,
@@ -6294,12 +6721,14 @@
         "three-point shooting",
         "team success"
       ],
-      "rank": 214
+      "rank": 214,
+      "conferenceRank": 103
     },
     {
       "id": 3912848,
       "name": "Dean Wade",
       "team": "PHI",
+      "conference": "East",
       "gp": 15,
       "min": 26.6,
       "pts": 4.7,
@@ -6325,12 +6754,14 @@
         "free-throw shooting",
         "scoring"
       ],
-      "rank": 215
+      "rank": 215,
+      "conferenceRank": 104
     },
     {
       "id": 4698719,
       "name": "Trevon Brazile",
       "team": "DEN",
+      "conference": "West",
       "gp": 21,
       "min": 17.0,
       "pts": 5.5,
@@ -6354,12 +6785,14 @@
         "free-throw shooting",
         "playmaking"
       ],
-      "rank": 216
+      "rank": 216,
+      "conferenceRank": 112
     },
     {
       "id": 4594327,
       "name": "Keegan Murray",
       "team": "SAC",
+      "conference": "West",
       "gp": 15,
       "min": 31.4,
       "pts": 11.2,
@@ -6382,12 +6815,14 @@
       "watch": [
         "team success"
       ],
-      "rank": 217
+      "rank": 217,
+      "conferenceRank": 113
     },
     {
       "id": 5104155,
       "name": "Bilal Coulibaly",
       "team": "WSH",
+      "conference": "East",
       "gp": 22,
       "min": 24.6,
       "pts": 6.8,
@@ -6410,12 +6845,14 @@
       "watch": [
         "playmaking"
       ],
-      "rank": 218
+      "rank": 218,
+      "conferenceRank": 105
     },
     {
       "id": 4683766,
       "name": "Isaiah Collier",
       "team": "UTAH",
+      "conference": "West",
       "gp": 17,
       "min": 15.8,
       "pts": 6.7,
@@ -6440,12 +6877,14 @@
         "free-throw shooting",
         "team success"
       ],
-      "rank": 219
+      "rank": 219,
+      "conferenceRank": 114
     },
     {
       "id": 2596112,
       "name": "Javonte Green",
       "team": "DET",
+      "conference": "East",
       "gp": 22,
       "min": 18.4,
       "pts": 7.0,
@@ -6470,12 +6909,14 @@
       "watch": [
         "playmaking"
       ],
-      "rank": 220
+      "rank": 220,
+      "conferenceRank": 106
     },
     {
       "id": 5149115,
       "name": "Allen Graves",
       "team": "TOR",
+      "conference": "East",
       "gp": 22,
       "min": 19.5,
       "pts": 6.8,
@@ -6498,12 +6939,14 @@
       "watch": [
         "playmaking"
       ],
-      "rank": 221
+      "rank": 221,
+      "conferenceRank": 107
     },
     {
       "id": 3978,
       "name": "DeMar DeRozan",
       "team": "DEN",
+      "conference": "West",
       "gp": 19,
       "min": 21.8,
       "pts": 9.9,
@@ -6527,12 +6970,14 @@
         "three-point shooting",
         "rebounding"
       ],
-      "rank": 222
+      "rank": 222,
+      "conferenceRank": 115
     },
     {
       "id": 4873153,
       "name": "Morez Johnson Jr.",
       "team": "DAL",
+      "conference": "West",
       "gp": 21,
       "min": 17.8,
       "pts": 6.5,
@@ -6556,12 +7001,14 @@
         "three-point shooting",
         "rim protection"
       ],
-      "rank": 223
+      "rank": 223,
+      "conferenceRank": 116
     },
     {
       "id": 5175643,
       "name": "Egor Demin",
       "team": "BKN",
+      "conference": "East",
       "gp": 16,
       "min": 22.7,
       "pts": 10.4,
@@ -6585,12 +7032,14 @@
         "shooting efficiency",
         "team success"
       ],
-      "rank": 224
+      "rank": 224,
+      "conferenceRank": 108
     },
     {
       "id": 4712896,
       "name": "Noah Clowney",
       "team": "BKN",
+      "conference": "East",
       "gp": 22,
       "min": 22.2,
       "pts": 8.0,
@@ -6614,12 +7063,14 @@
         "steals",
         "team success"
       ],
-      "rank": 225
+      "rank": 225,
+      "conferenceRank": 109
     },
     {
       "id": 3064560,
       "name": "Luke Kornet",
       "team": "SA",
+      "conference": "West",
       "gp": 24,
       "min": 15.0,
       "pts": 3.9,
@@ -6645,12 +7096,14 @@
         "three-point shooting",
         "steals"
       ],
-      "rank": 226
+      "rank": 226,
+      "conferenceRank": 117
     },
     {
       "id": 4348700,
       "name": "Goga Bitadze",
       "team": "ORL",
+      "conference": "East",
       "gp": 19,
       "min": 15.9,
       "pts": 4.7,
@@ -6675,12 +7128,14 @@
         "three-point shooting",
         "free-throw shooting"
       ],
-      "rank": 227
+      "rank": 227,
+      "conferenceRank": 110
     },
     {
       "id": 6585,
       "name": "Andre Drummond",
       "team": "NY",
+      "conference": "East",
       "gp": 19,
       "min": 13.6,
       "pts": 3.8,
@@ -6704,12 +7159,14 @@
         "steals",
         "scoring"
       ],
-      "rank": 228
+      "rank": 228,
+      "conferenceRank": 111
     },
     {
       "id": 5214640,
       "name": "Kasparas Jakucionis",
       "team": "MIL",
+      "conference": "East",
       "gp": 19,
       "min": 16.8,
       "pts": 8.3,
@@ -6733,12 +7190,14 @@
         "team success",
         "rim protection"
       ],
-      "rank": 229
+      "rank": 229,
+      "conferenceRank": 112
     },
     {
       "id": 4431893,
       "name": "Jamison Battle",
       "team": "TOR",
+      "conference": "East",
       "gp": 22,
       "min": 19.9,
       "pts": 9.0,
@@ -6762,12 +7221,14 @@
         "playmaking",
         "rim protection"
       ],
-      "rank": 230
+      "rank": 230,
+      "conferenceRank": 113
     },
     {
       "id": 5107157,
       "name": "Ryan Conwell",
       "team": "MIA",
+      "conference": "East",
       "gp": 20,
       "min": 19.4,
       "pts": 7.5,
@@ -6793,12 +7254,14 @@
         "shooting efficiency",
         "rebounding"
       ],
-      "rank": 231
+      "rank": 231,
+      "conferenceRank": 114
     },
     {
       "id": 4065778,
       "name": "Max Strus",
       "team": "LAC",
+      "conference": "West",
       "gp": 16,
       "min": 24.6,
       "pts": 7.9,
@@ -6822,12 +7285,14 @@
         "shooting efficiency",
         "team success"
       ],
-      "rank": 232
+      "rank": 232,
+      "conferenceRank": 118
     },
     {
       "id": 4277848,
       "name": "Marvin Bagley III",
       "team": "DEN",
+      "conference": "West",
       "gp": 21,
       "min": 12.3,
       "pts": 5.9,
@@ -6851,12 +7316,14 @@
         "steals",
         "playmaking"
       ],
-      "rank": 233
+      "rank": 233,
+      "conferenceRank": 119
     },
     {
       "id": 4398207,
       "name": "Jalen Slawson",
       "team": "IND",
+      "conference": "East",
       "gp": 20,
       "min": 14.1,
       "pts": 4.5,
@@ -6880,12 +7347,14 @@
       "watch": [
         "scoring"
       ],
-      "rank": 234
+      "rank": 234,
+      "conferenceRank": 115
     },
     {
       "id": 4683771,
       "name": "Ronald Holland II",
       "team": "DET",
+      "conference": "East",
       "gp": 19,
       "min": 16.1,
       "pts": 5.9,
@@ -6910,12 +7379,14 @@
         "shooting efficiency",
         "free-throw shooting"
       ],
-      "rank": 235
+      "rank": 235,
+      "conferenceRank": 116
     },
     {
       "id": 4432822,
       "name": "Isaac Okoro",
       "team": "CHI",
+      "conference": "East",
       "gp": 22,
       "min": 24.4,
       "pts": 7.0,
@@ -6938,12 +7409,14 @@
       "watch": [
         "shooting efficiency"
       ],
-      "rank": 236
+      "rank": 236,
+      "conferenceRank": 117
     },
     {
       "id": 4888725,
       "name": "Ryan Dunn",
       "team": "PHX",
+      "conference": "West",
       "gp": 22,
       "min": 15.0,
       "pts": 4.4,
@@ -6967,12 +7440,14 @@
         "free-throw shooting",
         "scoring"
       ],
-      "rank": 237
+      "rank": 237,
+      "conferenceRank": 120
     },
     {
       "id": 4897262,
       "name": "Will Richard",
       "team": "GS",
+      "conference": "West",
       "gp": 21,
       "min": 18.3,
       "pts": 5.9,
@@ -6996,12 +7471,14 @@
         "rim protection",
         "rebounding"
       ],
-      "rank": 238
+      "rank": 238,
+      "conferenceRank": 121
     },
     {
       "id": 4432582,
       "name": "Max Christie",
       "team": "DAL",
+      "conference": "West",
       "gp": 19,
       "min": 17.4,
       "pts": 6.5,
@@ -7024,12 +7501,14 @@
       "watch": [
         "playmaking"
       ],
-      "rank": 239
+      "rank": 239,
+      "conferenceRank": 122
     },
     {
       "id": 4683689,
       "name": "Jordan Walsh",
       "team": "BOS",
+      "conference": "East",
       "gp": 22,
       "min": 14.8,
       "pts": 5.1,
@@ -7054,12 +7533,14 @@
         "playmaking",
         "scoring"
       ],
-      "rank": 240
+      "rank": 240,
+      "conferenceRank": 118
     },
     {
       "id": 4277951,
       "name": "Luka Garza",
       "team": "BOS",
+      "conference": "East",
       "gp": 23,
       "min": 12.3,
       "pts": 5.1,
@@ -7084,12 +7565,14 @@
         "steals",
         "free-throw shooting"
       ],
-      "rank": 241
+      "rank": 241,
+      "conferenceRank": 119
     },
     {
       "id": 3934723,
       "name": "Thomas Bryant",
       "team": "CLE",
+      "conference": "East",
       "gp": 17,
       "min": 14.6,
       "pts": 7.5,
@@ -7113,12 +7596,14 @@
         "steals",
         "playmaking"
       ],
-      "rank": 242
+      "rank": 242,
+      "conferenceRank": 120
     },
     {
       "id": 4431687,
       "name": "Patrick Williams",
       "team": "CHI",
+      "conference": "East",
       "gp": 15,
       "min": 19.6,
       "pts": 6.6,
@@ -7139,12 +7624,14 @@
         "free-throw shooting"
       ],
       "watch": [],
-      "rank": 243
+      "rank": 243,
+      "conferenceRank": 121
     },
     {
       "id": 3913174,
       "name": "Luke Kennard",
       "team": "PHX",
+      "conference": "West",
       "gp": 21,
       "min": 17.2,
       "pts": 7.3,
@@ -7168,12 +7655,14 @@
         "steals",
         "rim protection"
       ],
-      "rank": 244
+      "rank": 244,
+      "conferenceRank": 123
     },
     {
       "id": 4277813,
       "name": "Herbert Jones",
       "team": "NO",
+      "conference": "West",
       "gp": 22,
       "min": 25.0,
       "pts": 6.3,
@@ -7197,12 +7686,14 @@
         "shooting efficiency",
         "team success"
       ],
-      "rank": 245
+      "rank": 245,
+      "conferenceRank": 124
     },
     {
       "id": 3037789,
       "name": "Bogdan Bogdanovic",
       "team": "HOU",
+      "conference": "West",
       "gp": 21,
       "min": 12.1,
       "pts": 5.0,
@@ -7227,12 +7718,14 @@
         "rebounding",
         "steals"
       ],
-      "rank": 246
+      "rank": 246,
+      "conferenceRank": 125
     },
     {
       "id": 5060701,
       "name": "Christian Anderson",
       "team": "CHA",
+      "conference": "East",
       "gp": 20,
       "min": 15.9,
       "pts": 6.5,
@@ -7256,12 +7749,14 @@
         "team success",
         "rebounding"
       ],
-      "rank": 247
+      "rank": 247,
+      "conferenceRank": 122
     },
     {
       "id": 4683747,
       "name": "Jaylon Tyson",
       "team": "CLE",
+      "conference": "East",
       "gp": 14,
       "min": 24.3,
       "pts": 7.4,
@@ -7284,12 +7779,14 @@
       "watch": [
         "shooting efficiency"
       ],
-      "rank": 248
+      "rank": 248,
+      "conferenceRank": 123
     },
     {
       "id": 5175647,
       "name": "Hugo Gonzalez",
       "team": "BOS",
+      "conference": "East",
       "gp": 24,
       "min": 13.8,
       "pts": 4.1,
@@ -7314,12 +7811,14 @@
         "scoring",
         "playmaking"
       ],
-      "rank": 249
+      "rank": 249,
+      "conferenceRank": 124
     },
     {
       "id": 4594326,
       "name": "Kris Murray",
       "team": "MEM",
+      "conference": "West",
       "gp": 21,
       "min": 17.7,
       "pts": 4.1,
@@ -7344,12 +7843,14 @@
         "free-throw shooting",
         "three-point shooting"
       ],
-      "rank": 250
+      "rank": 250,
+      "conferenceRank": 126
     },
     {
       "id": 4066262,
       "name": "Malik Monk",
       "team": "SAC",
+      "conference": "West",
       "gp": 18,
       "min": 16.7,
       "pts": 8.2,
@@ -7373,12 +7874,14 @@
         "team success",
         "rebounding"
       ],
-      "rank": 251
+      "rank": 251,
+      "conferenceRank": 127
     },
     {
       "id": 4065731,
       "name": "Jay Huff",
       "team": "IND",
+      "conference": "East",
       "gp": 18,
       "min": 14.7,
       "pts": 7.0,
@@ -7402,12 +7905,14 @@
         "steals",
         "playmaking"
       ],
-      "rank": 252
+      "rank": 252,
+      "conferenceRank": 125
     },
     {
       "id": 4278077,
       "name": "Jarred Vanderbilt",
       "team": "LAL",
+      "conference": "West",
       "gp": 18,
       "min": 10.9,
       "pts": 1.5,
@@ -7433,12 +7938,14 @@
         "free-throw shooting",
         "three-point shooting"
       ],
-      "rank": 253
+      "rank": 253,
+      "conferenceRank": 128
     },
     {
       "id": 5106262,
       "name": "Zuby Ejiofor",
       "team": "ATL",
+      "conference": "East",
       "gp": 17,
       "min": 13.6,
       "pts": 4.6,
@@ -7462,12 +7969,14 @@
         "scoring",
         "free-throw shooting"
       ],
-      "rank": 254
+      "rank": 254,
+      "conferenceRank": 126
     },
     {
       "id": 4431823,
       "name": "Miles McBride",
       "team": "NY",
+      "conference": "East",
       "gp": 20,
       "min": 17.4,
       "pts": 6.8,
@@ -7491,12 +8000,14 @@
         "rebounding",
         "playmaking"
       ],
-      "rank": 255
+      "rank": 255,
+      "conferenceRank": 127
     },
     {
       "id": 4433225,
       "name": "Tyler Kolek",
       "team": "NY",
+      "conference": "East",
       "gp": 19,
       "min": 12.3,
       "pts": 3.5,
@@ -7520,12 +8031,14 @@
         "scoring",
         "rebounding"
       ],
-      "rank": 256
+      "rank": 256,
+      "conferenceRank": 128
     },
     {
       "id": 2990969,
       "name": "Georges Niang",
       "team": "GS",
+      "conference": "West",
       "gp": 22,
       "min": 18.3,
       "pts": 6.5,
@@ -7549,12 +8062,14 @@
         "shooting efficiency",
         "rim protection"
       ],
-      "rank": 257
+      "rank": 257,
+      "conferenceRank": 129
     },
     {
       "id": 4702352,
       "name": "Kobe Sanders",
       "team": "LAC",
+      "conference": "West",
       "gp": 21,
       "min": 18.6,
       "pts": 6.4,
@@ -7578,12 +8093,14 @@
         "team success",
         "shooting efficiency"
       ],
-      "rank": 258
+      "rank": 258,
+      "conferenceRank": 130
     },
     {
       "id": 3134903,
       "name": "Gary Payton II",
       "team": "GS",
+      "conference": "West",
       "gp": 19,
       "min": 14.1,
       "pts": 5.1,
@@ -7607,12 +8124,14 @@
         "playmaking",
         "rebounding"
       ],
-      "rank": 259
+      "rank": 259,
+      "conferenceRank": 131
     },
     {
       "id": 4702656,
       "name": "Alijah Martin",
       "team": "TOR",
+      "conference": "East",
       "gp": 20,
       "min": 12.9,
       "pts": 5.0,
@@ -7637,12 +8156,14 @@
         "free-throw shooting",
         "rebounding"
       ],
-      "rank": 260
+      "rank": 260,
+      "conferenceRank": 129
     },
     {
       "id": 3133602,
       "name": "Svi Mykhailiuk",
       "team": "UTAH",
+      "conference": "West",
       "gp": 20,
       "min": 20.1,
       "pts": 7.2,
@@ -7666,12 +8187,14 @@
         "team success",
         "rim protection"
       ],
-      "rank": 261
+      "rank": 261,
+      "conferenceRank": 132
     },
     {
       "id": 4997538,
       "name": "Karlo Matkovic",
       "team": "NO",
+      "conference": "West",
       "gp": 20,
       "min": 16.0,
       "pts": 5.6,
@@ -7695,12 +8218,14 @@
         "free-throw shooting",
         "team success"
       ],
-      "rank": 262
+      "rank": 262,
+      "conferenceRank": 133
     },
     {
       "id": 2580365,
       "name": "Larry Nance Jr.",
       "team": "IND",
+      "conference": "East",
       "gp": 22,
       "min": 12.6,
       "pts": 4.6,
@@ -7724,12 +8249,14 @@
         "playmaking",
         "scoring"
       ],
-      "rank": 263
+      "rank": 263,
+      "conferenceRank": 130
     },
     {
       "id": 3134916,
       "name": "Jordan McLaughlin",
       "team": "SA",
+      "conference": "West",
       "gp": 17,
       "min": 10.6,
       "pts": 2.9,
@@ -7755,12 +8282,14 @@
         "scoring",
         "rebounding"
       ],
-      "rank": 264
+      "rank": 264,
+      "conferenceRank": 134
     },
     {
       "id": 5105854,
       "name": "Braden Smith",
       "team": "IND",
+      "conference": "East",
       "gp": 15,
       "min": 15.3,
       "pts": 4.3,
@@ -7784,12 +8313,14 @@
         "rebounding",
         "scoring"
       ],
-      "rank": 265
+      "rank": 265,
+      "conferenceRank": 131
     },
     {
       "id": 5106258,
       "name": "Gradey Dick",
       "team": "LAC",
+      "conference": "West",
       "gp": 17,
       "min": 14.8,
       "pts": 6.5,
@@ -7813,12 +8344,14 @@
         "team success",
         "playmaking"
       ],
-      "rank": 266
+      "rank": 266,
+      "conferenceRank": 135
     },
     {
       "id": 4602025,
       "name": "Sion James",
       "team": "CHA",
+      "conference": "East",
       "gp": 21,
       "min": 25.2,
       "pts": 5.2,
@@ -7842,12 +8375,14 @@
         "shooting efficiency",
         "team success"
       ],
-      "rank": 267
+      "rank": 267,
+      "conferenceRank": 132
     },
     {
       "id": 5106060,
       "name": "Jarace Walker",
       "team": "IND",
+      "conference": "East",
       "gp": 20,
       "min": 17.0,
       "pts": 5.3,
@@ -7871,12 +8406,14 @@
         "shooting efficiency",
         "free-throw shooting"
       ],
-      "rank": 268
+      "rank": 268,
+      "conferenceRank": 133
     },
     {
       "id": 4277869,
       "name": "Jose Alvarado",
       "team": "NY",
+      "conference": "East",
       "gp": 16,
       "min": 11.9,
       "pts": 4.4,
@@ -7900,12 +8437,14 @@
         "rebounding",
         "scoring"
       ],
-      "rank": 269
+      "rank": 269,
+      "conferenceRank": 134
     },
     {
       "id": 5061568,
       "name": "Carter Bryant",
       "team": "SA",
+      "conference": "West",
       "gp": 24,
       "min": 13.4,
       "pts": 3.8,
@@ -7930,12 +8469,14 @@
         "shooting efficiency",
         "steals"
       ],
-      "rank": 270
+      "rank": 270,
+      "conferenceRank": 136
     },
     {
       "id": 5242496,
       "name": "Noa Essengue",
       "team": "CHI",
+      "conference": "East",
       "gp": 21,
       "min": 13.5,
       "pts": 5.8,
@@ -7959,12 +8500,14 @@
         "playmaking",
         "free-throw shooting"
       ],
-      "rank": 271
+      "rank": 271,
+      "conferenceRank": 135
     },
     {
       "id": 4397475,
       "name": "AJ Green",
       "team": "MIL",
+      "conference": "East",
       "gp": 23,
       "min": 15.3,
       "pts": 6.3,
@@ -7989,12 +8532,14 @@
         "steals",
         "team success"
       ],
-      "rank": 272
+      "rank": 272,
+      "conferenceRank": 136
     },
     {
       "id": 3213,
       "name": "Al Horford",
       "team": "GS",
+      "conference": "West",
       "gp": 19,
       "min": 16.3,
       "pts": 3.8,
@@ -8018,12 +8563,14 @@
         "shooting efficiency",
         "free-throw shooting"
       ],
-      "rank": 273
+      "rank": 273,
+      "conferenceRank": 137
     },
     {
       "id": 5238230,
       "name": "Tre Johnson",
       "team": "WSH",
+      "conference": "East",
       "gp": 21,
       "min": 19.4,
       "pts": 8.2,
@@ -8047,12 +8594,14 @@
         "shooting efficiency",
         "rim protection"
       ],
-      "rank": 274
+      "rank": 274,
+      "conferenceRank": 137
     },
     {
       "id": 5105637,
       "name": "Adem Bona",
       "team": "PHI",
+      "conference": "East",
       "gp": 16,
       "min": 14.8,
       "pts": 2.8,
@@ -8078,12 +8627,14 @@
         "three-point shooting",
         "free-throw shooting"
       ],
-      "rank": 275
+      "rank": 275,
+      "conferenceRank": 138
     },
     {
       "id": 4703396,
       "name": "Graham Ike",
       "team": "GS",
+      "conference": "West",
       "gp": 14,
       "min": 9.0,
       "pts": 4.1,
@@ -8107,12 +8658,14 @@
         "scoring",
         "steals"
       ],
-      "rank": 276
+      "rank": 276,
+      "conferenceRank": 138
     },
     {
       "id": 4702177,
       "name": "Keon Ellis",
       "team": "BKN",
+      "conference": "East",
       "gp": 21,
       "min": 19.7,
       "pts": 4.8,
@@ -8136,12 +8689,14 @@
         "shooting efficiency",
         "rebounding"
       ],
-      "rank": 277
+      "rank": 277,
+      "conferenceRank": 139
     },
     {
       "id": 6478,
       "name": "Nikola Vucevic",
       "team": "ORL",
+      "conference": "East",
       "gp": 18,
       "min": 12.7,
       "pts": 4.2,
@@ -8165,12 +8720,14 @@
         "steals",
         "scoring"
       ],
-      "rank": 278
+      "rank": 278,
+      "conferenceRank": 140
     },
     {
       "id": 6578,
       "name": "Harrison Barnes",
       "team": "SA",
+      "conference": "West",
       "gp": 22,
       "min": 13.9,
       "pts": 4.8,
@@ -8195,12 +8752,14 @@
         "steals",
         "rebounding"
       ],
-      "rank": 279
+      "rank": 279,
+      "conferenceRank": 139
     },
     {
       "id": 4595400,
       "name": "Olivier-Maxence Prosper",
       "team": "MEM",
+      "conference": "West",
       "gp": 18,
       "min": 12.2,
       "pts": 5.4,
@@ -8225,12 +8784,14 @@
         "steals",
         "playmaking"
       ],
-      "rank": 280
+      "rank": 280,
+      "conferenceRank": 140
     },
     {
       "id": 4278129,
       "name": "Deandre Ayton",
       "team": "WSH",
+      "conference": "East",
       "gp": 22,
       "min": 12.4,
       "pts": 3.5,
@@ -8254,12 +8815,14 @@
         "free-throw shooting",
         "three-point shooting"
       ],
-      "rank": 281
+      "rank": 281,
+      "conferenceRank": 141
     },
     {
       "id": 4395650,
       "name": "Leaky Black",
       "team": "SAC",
+      "conference": "West",
       "gp": 18,
       "min": 17.4,
       "pts": 4.1,
@@ -8283,12 +8846,14 @@
         "team success",
         "free-throw shooting"
       ],
-      "rank": 282
+      "rank": 282,
+      "conferenceRank": 141
     },
     {
       "id": 4592857,
       "name": "Isaiah Crawford",
       "team": "HOU",
+      "conference": "West",
       "gp": 14,
       "min": 5.1,
       "pts": 2.2,
@@ -8315,12 +8880,14 @@
         "steals",
         "scoring"
       ],
-      "rank": 283
+      "rank": 283,
+      "conferenceRank": 142
     },
     {
       "id": 4431684,
       "name": "Trayce Jackson-Davis",
       "team": "TOR",
+      "conference": "East",
       "gp": 15,
       "min": 8.7,
       "pts": 3.3,
@@ -8344,12 +8911,14 @@
         "three-point shooting",
         "free-throw shooting"
       ],
-      "rank": 284
+      "rank": 284,
+      "conferenceRank": 142
     },
     {
       "id": 5075626,
       "name": "Baba Miller",
       "team": "LAC",
+      "conference": "West",
       "gp": 17,
       "min": 8.4,
       "pts": 3.5,
@@ -8373,12 +8942,14 @@
         "team success",
         "scoring"
       ],
-      "rank": 285
+      "rank": 285,
+      "conferenceRank": 143
     },
     {
       "id": 3133635,
       "name": "Jevon Carter",
       "team": "ORL",
+      "conference": "East",
       "gp": 16,
       "min": 14.1,
       "pts": 5.1,
@@ -8402,12 +8973,14 @@
         "free-throw shooting",
         "rebounding"
       ],
-      "rank": 286
+      "rank": 286,
+      "conferenceRank": 143
     },
     {
       "id": 5164559,
       "name": "Nate Ament",
       "team": "MIL",
+      "conference": "East",
       "gp": 22,
       "min": 18.0,
       "pts": 6.1,
@@ -8431,12 +9004,14 @@
         "team success",
         "playmaking"
       ],
-      "rank": 287
+      "rank": 287,
+      "conferenceRank": 144
     },
     {
       "id": 4431772,
       "name": "Myron Gardner",
       "team": "MIA",
+      "conference": "East",
       "gp": 16,
       "min": 10.5,
       "pts": 3.6,
@@ -8461,12 +9036,14 @@
         "steals",
         "scoring"
       ],
-      "rank": 288
+      "rank": 288,
+      "conferenceRank": 145
     },
     {
       "id": 5239561,
       "name": "Jase Richardson",
       "team": "ORL",
+      "conference": "East",
       "gp": 15,
       "min": 16.7,
       "pts": 4.5,
@@ -8490,12 +9067,14 @@
         "shooting efficiency",
         "rebounding"
       ],
-      "rank": 289
+      "rank": 289,
+      "conferenceRank": 146
     },
     {
       "id": 4433149,
       "name": "LJ Cryer",
       "team": "GS",
+      "conference": "West",
       "gp": 15,
       "min": 10.7,
       "pts": 6.1,
@@ -8519,12 +9098,14 @@
         "steals",
         "rebounding"
       ],
-      "rank": 290
+      "rank": 290,
+      "conferenceRank": 144
     },
     {
       "id": 5044385,
       "name": "Leonard Miller",
       "team": "CHI",
+      "conference": "East",
       "gp": 14,
       "min": 13.5,
       "pts": 5.1,
@@ -8548,12 +9129,14 @@
         "three-point shooting",
         "steals"
       ],
-      "rank": 291
+      "rank": 291,
+      "conferenceRank": 147
     },
     {
       "id": 4845374,
       "name": "Bub Carrington",
       "team": "WSH",
+      "conference": "East",
       "gp": 19,
       "min": 15.4,
       "pts": 4.1,
@@ -8577,12 +9160,14 @@
         "shooting efficiency",
         "rebounding"
       ],
-      "rank": 292
+      "rank": 292,
+      "conferenceRank": 148
     },
     {
       "id": 4065663,
       "name": "Josh Okogie",
       "team": "UTAH",
+      "conference": "West",
       "gp": 23,
       "min": 17.7,
       "pts": 4.0,
@@ -8606,12 +9191,14 @@
         "shooting efficiency",
         "team success"
       ],
-      "rank": 293
+      "rank": 293,
+      "conferenceRank": 145
     },
     {
       "id": 5106058,
       "name": "Emanuel Sharp",
       "team": "SAC",
+      "conference": "West",
       "gp": 22,
       "min": 17.4,
       "pts": 5.3,
@@ -8635,12 +9222,14 @@
         "team success",
         "rebounding"
       ],
-      "rank": 294
+      "rank": 294,
+      "conferenceRank": 146
     },
     {
       "id": 4683750,
       "name": "Jordan Hawkins",
       "team": "CHI",
+      "conference": "East",
       "gp": 14,
       "min": 14.2,
       "pts": 6.4,
@@ -8664,12 +9253,14 @@
         "rebounding",
         "steals"
       ],
-      "rank": 295
+      "rank": 295,
+      "conferenceRank": 149
     },
     {
       "id": 5211176,
       "name": "Tidjane Salaun",
       "team": "CHA",
+      "conference": "East",
       "gp": 19,
       "min": 12.7,
       "pts": 4.7,
@@ -8693,12 +9284,14 @@
         "team success",
         "playmaking"
       ],
-      "rank": 296
+      "rank": 296,
+      "conferenceRank": 150
     },
     {
       "id": 4432811,
       "name": "Josh Green",
       "team": "UTAH",
+      "conference": "West",
       "gp": 20,
       "min": 19.9,
       "pts": 4.4,
@@ -8722,12 +9315,14 @@
         "team success",
         "rebounding"
       ],
-      "rank": 297
+      "rank": 297,
+      "conferenceRank": 147
     },
     {
       "id": 2583632,
       "name": "Royce O'Neale",
       "team": "CHA",
+      "conference": "East",
       "gp": 18,
       "min": 19.4,
       "pts": 4.9,
@@ -8751,12 +9346,14 @@
         "shooting efficiency",
         "team success"
       ],
-      "rank": 298
+      "rank": 298,
+      "conferenceRank": 151
     },
     {
       "id": 4433174,
       "name": "Dylan Cardwell",
       "team": "SAC",
+      "conference": "West",
       "gp": 15,
       "min": 14.1,
       "pts": 3.5,
@@ -8781,12 +9378,14 @@
         "free-throw shooting",
         "three-point shooting"
       ],
-      "rank": 299
+      "rank": 299,
+      "conferenceRank": 148
     },
     {
       "id": 4701233,
       "name": "Craig Porter Jr.",
       "team": "CLE",
+      "conference": "East",
       "gp": 16,
       "min": 10.3,
       "pts": 1.7,
@@ -8810,12 +9409,14 @@
         "scoring",
         "three-point shooting"
       ],
-      "rank": 300
+      "rank": 300,
+      "conferenceRank": 152
     },
     {
       "id": 4684793,
       "name": "Kyle Filipowski",
       "team": "UTAH",
+      "conference": "West",
       "gp": 17,
       "min": 10.8,
       "pts": 4.6,
@@ -8839,12 +9440,14 @@
         "free-throw shooting",
         "team success"
       ],
-      "rank": 301
+      "rank": 301,
+      "conferenceRank": 149
     },
     {
       "id": 4278572,
       "name": "Jamal Cain",
       "team": "ORL",
+      "conference": "East",
       "gp": 17,
       "min": 13.9,
       "pts": 4.4,
@@ -8868,12 +9471,14 @@
         "steals",
         "playmaking"
       ],
-      "rank": 302
+      "rank": 302,
+      "conferenceRank": 153
     },
     {
       "id": 4066399,
       "name": "Micah Potter",
       "team": "POR",
+      "conference": "West",
       "gp": 14,
       "min": 8.9,
       "pts": 2.9,
@@ -8899,12 +9504,14 @@
         "steals",
         "scoring"
       ],
-      "rank": 303
+      "rank": 303,
+      "conferenceRank": 150
     },
     {
       "id": 5174655,
       "name": "Chaney Johnson",
       "team": "BKN",
+      "conference": "East",
       "gp": 15,
       "min": 15.9,
       "pts": 4.1,
@@ -8928,12 +9535,14 @@
         "shooting efficiency",
         "scoring"
       ],
-      "rank": 304
+      "rank": 304,
+      "conferenceRank": 154
     },
     {
       "id": 4066650,
       "name": "Zach Collins",
       "team": "CHI",
+      "conference": "East",
       "gp": 14,
       "min": 11.5,
       "pts": 3.6,
@@ -8957,12 +9566,14 @@
         "steals",
         "scoring"
       ],
-      "rank": 305
+      "rank": 305,
+      "conferenceRank": 155
     },
     {
       "id": 6609,
       "name": "Khris Middleton",
       "team": "WSH",
+      "conference": "East",
       "gp": 15,
       "min": 14.9,
       "pts": 3.8,
@@ -8986,12 +9597,14 @@
         "steals",
         "scoring"
       ],
-      "rank": 306
+      "rank": 306,
+      "conferenceRank": 156
     },
     {
       "id": 3135046,
       "name": "Tyus Jones",
       "team": "DEN",
+      "conference": "West",
       "gp": 17,
       "min": 10.5,
       "pts": 2.1,
@@ -9015,12 +9628,14 @@
         "shooting efficiency",
         "rebounding"
       ],
-      "rank": 307
+      "rank": 307,
+      "conferenceRank": 151
     },
     {
       "id": 4432185,
       "name": "Micah Peavy",
       "team": "OKC",
+      "conference": "West",
       "gp": 17,
       "min": 17.9,
       "pts": 3.4,
@@ -9044,12 +9659,14 @@
         "shooting efficiency",
         "free-throw shooting"
       ],
-      "rank": 308
+      "rank": 308,
+      "conferenceRank": 152
     },
     {
       "id": 4873090,
       "name": "Labaron Philon Jr.",
       "team": "PHI",
+      "conference": "East",
       "gp": 17,
       "min": 7.6,
       "pts": 3.0,
@@ -9074,12 +9691,14 @@
         "free-throw shooting",
         "steals"
       ],
-      "rank": 309
+      "rank": 309,
+      "conferenceRank": 157
     },
     {
       "id": 4593016,
       "name": "Quinten Post",
       "team": "MEM",
+      "conference": "West",
       "gp": 16,
       "min": 10.2,
       "pts": 3.6,
@@ -9104,12 +9723,14 @@
         "playmaking",
         "steals"
       ],
-      "rank": 310
+      "rank": 310,
+      "conferenceRank": 153
     },
     {
       "id": 4702384,
       "name": "Nique Clifford",
       "team": "OKC",
+      "conference": "West",
       "gp": 20,
       "min": 11.8,
       "pts": 3.3,
@@ -9133,12 +9754,14 @@
         "scoring",
         "steals"
       ],
-      "rank": 311
+      "rank": 311,
+      "conferenceRank": 154
     },
     {
       "id": 5144126,
       "name": "Will Riley",
       "team": "WSH",
+      "conference": "East",
       "gp": 20,
       "min": 9.4,
       "pts": 3.5,
@@ -9162,12 +9785,14 @@
         "steals",
         "rebounding"
       ],
-      "rank": 312
+      "rank": 312,
+      "conferenceRank": 158
     },
     {
       "id": 4592435,
       "name": "Branden Carlson",
       "team": "POR",
+      "conference": "West",
       "gp": 16,
       "min": 8.2,
       "pts": 2.0,
@@ -9192,12 +9817,14 @@
         "steals",
         "three-point shooting"
       ],
-      "rank": 313
+      "rank": 313,
+      "conferenceRank": 155
     },
     {
       "id": 4684208,
       "name": "Brooks Barnhizer",
       "team": "OKC",
+      "conference": "West",
       "gp": 14,
       "min": 5.9,
       "pts": 1.9,
@@ -9221,12 +9848,14 @@
         "three-point shooting",
         "scoring"
       ],
-      "rank": 314
+      "rank": 314,
+      "conferenceRank": 156
     },
     {
       "id": 4279318,
       "name": "Daeqwon Plowden",
       "team": "SAC",
+      "conference": "West",
       "gp": 15,
       "min": 11.0,
       "pts": 3.0,
@@ -9250,7 +9879,8 @@
         "team success",
         "rebounding"
       ],
-      "rank": 315
+      "rank": 315,
+      "conferenceRank": 157
     }
   ]
 }

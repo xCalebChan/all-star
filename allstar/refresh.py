@@ -18,7 +18,10 @@ from .model import score_players
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "site" / "data" / "ladder.json"
+HISTORY_DIR = ROOT / "site" / "data" / "history"
+HISTORY_INDEX = HISTORY_DIR / "index.json"
 TORONTO = ZoneInfo("America/Toronto")
+WEST_TEAMS = {"DEN", "MIN", "OKC", "LAC", "DAL", "PHX", "NOP", "NO", "LAL", "SAC", "GSW", "GS", "HOU", "UTA", "MEM", "POR", "SAS", "SA"}
 
 
 def season_for_day(day: date) -> str:
@@ -120,6 +123,7 @@ def fetch_espn_stats() -> pd.DataFrame:
         for entry in conference.get("standings", {}).get("entries", []):
             team = entry.get("team", {})
             record = {stat.get("name"): stat.get("value") for stat in entry.get("stats", [])}
+            record["conference"] = conference.get("abbreviation")
             team_records[team.get("abbreviation", "")] = record
 
     rows = []
@@ -135,6 +139,7 @@ def fetch_espn_stats() -> pd.DataFrame:
             "PLAYER_ID": athlete.get("id"),
             "PLAYER_NAME": athlete.get("displayName", "Unknown"),
             "TEAM_ABBREVIATION": team,
+            "CONFERENCE": record.get("conference"),
             "PLAYER_POSITION": athlete.get("position", {}).get("abbreviation", ""),
             "GP": values.get("gamesPlayed", 0),
             "MIN": values.get("avgMinutes", 0),
@@ -171,6 +176,7 @@ def make_payload(df: pd.DataFrame, fetched_at: datetime, game_count: int) -> dic
             "id": player_id,
             "name": str(item.get("PLAYER_NAME") if pd.notna(item.get("PLAYER_NAME")) else "Unknown"),
             "team": str(item.get("TEAM_ABBREVIATION") if pd.notna(item.get("TEAM_ABBREVIATION")) else "—"),
+            "conference": str(item.get("CONFERENCE") if pd.notna(item.get("CONFERENCE")) and item.get("CONFERENCE") in {"East", "West"} else ("West" if item.get("TEAM_ABBREVIATION") in WEST_TEAMS else "East")),
             "gp": int(_number(item, "GP")),
             "min": round(_number(item, "MIN"), 1),
             "pts": round(_number(item, "PTS"), 1),
@@ -199,6 +205,11 @@ def make_payload(df: pd.DataFrame, fetched_at: datetime, game_count: int) -> dic
         score = by_id[r["id"]]
         r["score"], r["case"], r["watch"], r["rank"] = score["score"], score["case"], score["watch"], score["rank"]
     rows.sort(key=lambda r: r["rank"])
+    conference_ranks = {"East": 0, "West": 0}
+    for row in rows:
+        side = row["conference"]
+        conference_ranks[side] = conference_ranks.get(side, 0) + 1
+        row["conferenceRank"] = conference_ranks[side]
     return {
         "season": SEASON,
         "updatedAt": fetched_at.isoformat(),
@@ -207,7 +218,7 @@ def make_payload(df: pd.DataFrame, fetched_at: datetime, game_count: int) -> dic
         "model": "Season-relative impact index",
         "dataSource": "ESPN NBA player statistics",
         "modelNote": "An explainable score combining scoring, playmaking, rebounding, defense, shooting, team success and availability. It is a ranking aid, not an official selection or voting probability.",
-        "voteData": "Official fan vote totals are not published in the daily NBA player-stats feed.",
+        "voteData": "Starter watch is stat-led. The latest published NBA formula weights fans 50%, current players 25% and media 25%; official vote totals are not included in this stats feed.",
         "players": rows,
     }
 
@@ -232,8 +243,35 @@ def refresh(force: bool = False, today: date | None = None) -> bool:
     temporary = OUTPUT.with_suffix(".json.tmp")
     temporary.write_text(json.dumps(payload, indent=2), encoding="utf-8")
     temporary.replace(OUTPUT)
+    write_weekly_history(payload, local_today)
     LOG.info("Updated %d-player ladder for %s after %d games.", len(payload["players"]), SEASON, games)
     return True
+
+
+def write_weekly_history(payload: dict, day: date) -> None:
+    iso_year, iso_week, _ = day.isocalendar()
+    week_key = f"{iso_year}-W{iso_week:02d}"
+    week_start = day - timedelta(days=day.weekday())
+    week_label = f"Week of {week_start.strftime('%b')} {week_start.day}"
+    HISTORY_DIR.mkdir(parents=True, exist_ok=True)
+    snapshot_players = [{
+        key: player.get(key) for key in (
+            "id", "name", "team", "conference", "rank", "conferenceRank", "score", "pts", "image"
+        )
+    } for player in payload["players"]]
+    snapshot = {"week": week_key, "label": week_label, "updatedAt": payload["updatedAt"], "players": snapshot_players}
+    snapshot["season"] = payload["season"]
+    (HISTORY_DIR / f"{week_key}.json").write_text(json.dumps(snapshot, indent=2), encoding="utf-8")
+    existing = {"weeks": []}
+    if HISTORY_INDEX.exists():
+        try:
+            existing = json.loads(HISTORY_INDEX.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            LOG.warning("Could not read history index; rebuilding it.")
+    weeks = {item["key"]: item for item in existing.get("weeks", []) if isinstance(item, dict) and item.get("key")}
+    weeks[week_key] = {"key": week_key, "label": week_label, "season": payload["season"]}
+    ordered = sorted(weeks.values(), key=lambda item: item["key"], reverse=True)
+    HISTORY_INDEX.write_text(json.dumps({"weeks": ordered}, indent=2), encoding="utf-8")
 
 
 def main() -> None:
