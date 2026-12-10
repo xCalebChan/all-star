@@ -2,14 +2,11 @@ name: Refresh All-Star ladder
 
 on:
   schedule:
-    # 07:00 UTC is 03:00 EDT; 08:00 UTC is 03:00 EST. The job checks Toronto time.
     - cron: '0 7,8 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: refresh-all-star-ladder
@@ -18,8 +15,6 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -42,28 +37,8 @@ jobs:
         run: python -m allstar.refresh ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
       - name: Commit updated ladder
         if: github.event_name == 'workflow_dispatch' || steps.window.outputs.run == 'true'
-        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site/data/ladder.json
-          if git diff --cached --quiet; then
-            echo "updated=false" >> "$GITHUB_OUTPUT"
-          else
-            git commit -m "Refresh daily All-Star ladder"
-            git push
-            echo "updated=true" >> "$GITHUB_OUTPUT"
-          fi
-      - name: Configure GitHub Pages
-        if: steps.commit.outputs.updated == 'true'
-        uses: actions/configure-pages@v5
-      - name: Upload website
-        if: steps.commit.outputs.updated == 'true'
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-      - name: Publish website
-        if: steps.commit.outputs.updated == 'true'
-        id: deployment
-        uses: actions/deploy-pages@v4
-
+          git diff --cached --quiet || (git commit -m "Refresh daily All-Star ladder" && git push)

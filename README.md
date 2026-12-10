@@ -22,8 +22,6 @@ The NBA Stats API can occasionally throttle requests. A failed refresh leaves th
 
 The site is a static app in `site/` and reads `site/data/ladder.json`. The included `vercel.json` publishes that folder at the domain root. Import this repository into Vercel with the repository root as the project root; no build command is needed. Vercel can then deploy on each push, including the daily ladder snapshot commits.
 
-GitHub Pages is also supported: set **Settings → Pages → Build and deployment → Source → GitHub Actions**, then run **Actions → Publish ladder website** once. Each successful scheduled data update triggers a fresh Pages deployment too.
-
 For local preview, serve the repository root so the relative JSON endpoint resolves:
 
 ```bash
