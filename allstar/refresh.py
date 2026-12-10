@@ -64,6 +64,16 @@ def completed_games(game_day: date) -> int:
 
 
 def fetch_stats() -> pd.DataFrame:
+    """Fetch the season leaderboard from ESPN, which is reachable in CI.
+
+    NBA Stats remains a fallback because its public endpoint can time out on
+    hosted runners even when the scoreboard CDN is available.
+    """
+    try:
+        return fetch_espn_stats()
+    except Exception as espn_error:
+        LOG.warning("ESPN stats feed failed; trying NBA Stats: %s", espn_error)
+
     last_error = None
     for attempt in range(3):
         try:
@@ -81,6 +91,69 @@ def fetch_stats() -> pd.DataFrame:
             if attempt < 2:
                 time.sleep(4 * (attempt + 1))
     raise RuntimeError(f"Could not fetch NBA player stats: {last_error}")
+
+
+def fetch_espn_stats() -> pd.DataFrame:
+    api_root = "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba"
+    params = {
+        "region": "us", "lang": "en", "contentorigin": "espn",
+        "limit": 100, "page": 1, "season": int(SEASON.split("-")[0]) + 1,
+        "seasontype": 2,
+    }
+    response = requests.get(f"{api_root}/statistics/byathlete", params=params, headers=NBA_HEADERS, timeout=25)
+    response.raise_for_status()
+    first_page = response.json()
+    category_names = {category["name"]: category["names"] for category in first_page.get("categories", [])}
+    total_pages = int(first_page.get("pagination", {}).get("pages", 1))
+    athletes = list(first_page.get("athletes", []))
+    for page in range(2, total_pages + 1):
+        params["page"] = page
+        response = requests.get(f"{api_root}/statistics/byathlete", params=params, headers=NBA_HEADERS, timeout=25)
+        response.raise_for_status()
+        athletes.extend(response.json().get("athletes", []))
+
+    standings_url = "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
+    standings_response = requests.get(standings_url, params={"season": params["season"]}, headers=NBA_HEADERS, timeout=25)
+    standings_response.raise_for_status()
+    team_records = {}
+    for conference in standings_response.json().get("children", []):
+        for entry in conference.get("standings", {}).get("entries", []):
+            team = entry.get("team", {})
+            record = {stat.get("name"): stat.get("value") for stat in entry.get("stats", [])}
+            team_records[team.get("abbreviation", "")] = record
+
+    rows = []
+    for entry in athletes:
+        athlete = entry.get("athlete", {})
+        values = {}
+        for category in entry.get("categories", []):
+            names = category_names.get(category.get("name"), [])
+            values.update(zip(names, category.get("values", [])))
+        team = athlete.get("teamShortName", "")
+        record = team_records.get(team, {})
+        rows.append({
+            "PLAYER_ID": athlete.get("id"),
+            "PLAYER_NAME": athlete.get("displayName", "Unknown"),
+            "TEAM_ABBREVIATION": team,
+            "PLAYER_POSITION": athlete.get("position", {}).get("abbreviation", ""),
+            "GP": values.get("gamesPlayed", 0),
+            "MIN": values.get("avgMinutes", 0),
+            "PTS": values.get("avgPoints", 0),
+            "REB": values.get("avgRebounds", 0),
+            "AST": values.get("avgAssists", 0),
+            "STL": values.get("avgSteals", 0),
+            "BLK": values.get("avgBlocks", 0),
+            "FG_PCT": values.get("fieldGoalPct", 0) / 100,
+            "FG3_PCT": values.get("threePointFieldGoalPct", 0) / 100,
+            "FT_PCT": values.get("freeThrowPct", 0) / 100,
+            "W": record.get("wins", 0),
+            "L": record.get("losses", 0),
+            "W_PCT": record.get("winPercent", 0.5),
+            "HEADSHOT_URL": athlete.get("headshot", {}).get("href", ""),
+        })
+    if not rows:
+        raise RuntimeError("ESPN returned no NBA player rows")
+    return pd.DataFrame(rows)
 
 
 def make_payload(df: pd.DataFrame, fetched_at: datetime, game_count: int) -> dict:
@@ -112,6 +185,7 @@ def make_payload(df: pd.DataFrame, fetched_at: datetime, game_count: int) -> dic
             "losses": int(_number(item, "L")),
             "winPct": round(_number(item, "W_PCT") * 100, 1),
             "position": str(item.get("PLAYER_POSITION") if pd.notna(item.get("PLAYER_POSITION")) else ""),
+            "image": str(item.get("HEADSHOT_URL") or f"https://cdn.nba.com/headshots/nba/latest/1040x760/{player_id}.png"),
         })
     model_rows = [{
         "id": r["id"], "GP": r["gp"], "PTS": r["pts"], "REB": r["reb"], "AST": r["ast"],
@@ -124,13 +198,14 @@ def make_payload(df: pd.DataFrame, fetched_at: datetime, game_count: int) -> dic
     for r in rows:
         score = by_id[r["id"]]
         r["score"], r["case"], r["watch"], r["rank"] = score["score"], score["case"], score["watch"], score["rank"]
-        r["image"] = f"https://cdn.nba.com/headshots/nba/latest/1040x760/{r['id']}.png"
+    rows.sort(key=lambda r: r["rank"])
     return {
         "season": SEASON,
         "updatedAt": fetched_at.isoformat(),
         "updatedLabel": f"{fetched_at.strftime('%b')} {fetched_at.day}, {fetched_at.year} · {fetched_at.strftime('%I:%M %p')} ET",
         "gamesOnRefreshDay": game_count,
         "model": "Season-relative impact index",
+        "dataSource": "ESPN NBA player statistics",
         "modelNote": "An explainable score combining scoring, playmaking, rebounding, defense, shooting, team success and availability. It is a ranking aid, not an official selection or voting probability.",
         "voteData": "Official fan vote totals are not published in the daily NBA player-stats feed.",
         "players": rows,
